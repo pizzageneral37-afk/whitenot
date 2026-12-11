@@ -5,18 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Book your slot | Whitenot BGC</title>
-<meta name="description" content="Request your Whitenot slot in BGC: solo, friends, your team or a company event. No payment needed.">
+<meta name="description" content="Request your Whitenot slot in BGC: solo, friends, your team or a company event. No payment needed to request.">
 <meta name="theme-color" content="#03050C">
 <meta property="og:title" content="Book your slot | Whitenot BGC">
-<meta property="og:description" content="Request your Whitenot slot in BGC: solo, friends, your team or a company event. No payment needed.">
+<meta property="og:description" content="Request your Whitenot slot in BGC: solo, friends, your team or a company event. No payment needed to request.">
 <meta property="og:image" content="../assets/img/hero-poster.webp">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="../assets/img/hall.webp">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
-<body>
+<body class="vip-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="../" aria-label="Whitenot home"><svg class="wn-word" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -2 314.0 72" aria-hidden="true"><g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path class="wn-l" d="M5.5 24 V46 C5.5 57 10.5 64 16.5 64 C22.5 64 27.5 57 27.5 46 V36 M27.5 46 C27.5 57 32.5 64 38.5 64 C44.5 64 49.5 57 49.5 46 V24" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M60.5 0 V64 M60.5 44 C60.5 31 66.5 24 75.5 24 C84.5 24 90.5 31 90.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M101.5 26 V64" stroke="#FFFFFF" pathLength="1"/><circle class="wn-dot" cx="101.5" cy="9" r="6.2" fill="#7FB2FF"/><path class="wn-l" d="M118.5 4 V51 C118.5 60 122.5 64 129.5 64 H133.5 M112.5 24 H132.5" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M146.5 44 H183.5 C183.5 31 175.5 24 164.5 24 C152.5 24 144.5 32 144.5 44 C144.5 56 152.5 64 164.5 64 C172.5 64 178.5 60 181.5 54" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M195.5 24 V64 M195.5 44 C195.5 31 201.5 24 210.5 24 C219.5 24 225.5 31 225.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l wn-o" d="M256.5 24 A20 20 0 1 1 256.5 64 A20 20 0 1 1 256.5 24" stroke="#7FB2FF" pathLength="1"/><path class="wn-l" d="M293.5 4 V51 C293.5 60 297.5 64 304.5 64 H308.5 M287.5 24 H307.5" stroke="#FFFFFF" pathLength="1"/></g></svg></a>
@@ -24,18 +23,26 @@
 <a class="btn btn-led" href="../book/" data-book><span class="dot" aria-hidden="true"></span>Book</a>
 </div></header>
 <main id="main">
-<section class="bk" aria-labelledby="h1">
- <div class="bg" aria-hidden="true"><img src="../assets/img/hall.webp" alt="" width="1280" height="720" fetchpriority="high"></div>
- <div class="wrap bk-grid">
-  <div>
-   <span class="live"><span class="pulse" aria-hidden="true"></span>Opening soon in BGC, Metro Manila</span>
-   <h1 class="d1" id="h1" style="margin:24px 0;font-size:clamp(52px,7vw,112px)">Save your chairs.</h1>
-   <p class="lede" style="color:rgba(255,255,255,.85)">Five quick steps. We confirm by text before anything is booked, and the waitlist gets first pick of opening dates.</p>
-   <ul><li>No payment needed to request</li><li>A licensed dentist checks every guest</li><li>Solo, friends, your team or a company event</li></ul>
+<div class="vip-wrap">
+ <section class="vip" data-vip aria-labelledby="h1">
+  <div class="bg" aria-hidden="true"><img src="../assets/img/hall-empty.webp" alt="" width="1280" height="720" fetchpriority="high"></div>
+  <span class="live"><span class="pulse" aria-hidden="true"></span>Opening soon in BGC, Metro Manila</span>
+  <h1 class="d1" id="h1"><span class="ln"><span>Save your</span></span><span class="ln"><span>chairs.</span></span></h1>
+  <p class="lede">Five quick steps. We confirm by text before anything is booked, and the waitlist gets first pick of opening dates.</p>
+  <div class="vip-row" aria-hidden="true"></div>
+  <div class="vip-card" aria-live="polite">
+   <div class="vtop"><b>Your request</b><ol class="vip-steps" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol></div>
+   <dl><dt>Night</dt><dd data-v="mode" class="empty">Not set yet</dd><dt>Group</dt><dd data-v="size" class="empty">Not set yet</dd><dt>Occasion</dt><dd data-v="occasion" class="empty">Not set yet</dd><dt>When</dt><dd data-v="when" class="empty">Not set yet</dd><dt>Name</dt><dd data-v="name" class="empty">Not set yet</dd></dl>
   </div>
-  <div class="funnel" id="book" data-funnel aria-label="Booking request"><noscript><p class="small">Booking needs JavaScript. Email <a href="mailto:hello@whitenot.example">hello@whitenot.example</a> with your date and group size.</p></noscript></div>
+  <ul class="vip-next"><li>No payment needed to request</li><li>A licensed dentist checks every guest</li><li>We text you to confirm before anything is booked</li></ul>
+ </section>
+ <div class="vip-form">
+  <div style="width:100%;max-width:480px">
+   <div class="vipbar" data-vipbar aria-hidden="true"><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span data-b="t">Who's coming?</span><span data-b="s">Step 1 of 5</span></div>
+   <div class="funnel" id="book" data-funnel aria-label="Booking request"><noscript><p class="small">Booking needs JavaScript. Email <a href="mailto:hello@whitenot.example">hello@whitenot.example</a> with your date and group size.</p></noscript></div>
+  </div>
  </div>
-</section>
+</div>
 </main>
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">

@@ -34,7 +34,8 @@
   <div>
    <span class="live"><span class="pulse" aria-hidden="true"></span>Opening soon in BGC, Metro Manila</span>
    <h1 class="d1" id="h1"><span class="ln"><span>Team night,</span></span><span class="ln"><span>not team</span></span><span class="ln"><span class="glowword">building.</span></span></h1>
-   <p class="lede">Bring 4 to 15 people. We bring the DJ, the drinks, the lounge and a licensed dentist, then everyone whitens side by side in one glowing row.</p>
+   <p class="lede">Bring 4 to 15 people. We bring the DJ, the drinks and a licensed dentist. Then everyone whitens side by side in one glowing row.</p>
+   <p class="lede-m">DJ, lounge, a licensed dentist. Then the row lights up.</p>
    <div class="hero-ctas"><a class="btn btn-led" href="#book" data-book data-who="team"><span class="dot" aria-hidden="true"></span>Book your team night</a><a class="btn btn-ghost" href="#night">See how the night works</a></div>
    <div class="hero-foot"><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Dentist check for every guest</span><span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Solo, friends or the whole team</span></div>
   </div>
@@ -44,18 +45,18 @@
 
 <div class="marquee" aria-label="Whitenot at a glance"><div class="mq-track"><div class="mq-set"><span class="mq-item">Up to 15 chairs side by side</span><span class="mq-dot"></span><span class="mq-item">Licensed dentist on site</span><span class="mq-dot"></span><span class="mq-item">Live DJ and a private lounge</span><span class="mq-dot"></span><span class="mq-item">BGC, Metro Manila</span><span class="mq-dot"></span><span class="mq-item">Groups of 1 to 15</span><span class="mq-dot"></span></div><div class="mq-set" aria-hidden="true"><span class="mq-item">Up to 15 chairs side by side</span><span class="mq-dot"></span><span class="mq-item">Licensed dentist on site</span><span class="mq-dot"></span><span class="mq-item">Live DJ and a private lounge</span><span class="mq-dot"></span><span class="mq-item">BGC, Metro Manila</span><span class="mq-dot"></span><span class="mq-item">Groups of 1 to 15</span><span class="mq-dot"></span></div></div></div>
 
-<section class="versus" aria-labelledby="vs-h">
+<section class="versus sheet light" aria-labelledby="vs-h">
  <div class="wrap">
   <div class="versus-head">
    <h2 class="d2" id="vs-h">Cold pizza in the pantry, or a night they talk about on Monday.</h2>
-   <p class="lede">Drag the line. Same team, same Friday. One of these nights ends with half the room checking their phones.</p>
+   <p class="lede">Same team, same Friday. Drag the line and pick the night people actually remember.</p>
   </div>
   <div class="compare" data-compare>
    <img class="c-usual" src="./assets/img/usual.webp" alt="A dull office pantry night: cold pizza, harsh lights, coworkers on their phones during a speech" width="1024" height="683" loading="lazy">
    <div class="c-night-wrap"><img src="./assets/img/night.webp" alt="Three coworkers laughing and clinking drinks in the Whitenot lounge at night" width="1080" height="720" loading="lazy"></div>
    <span class="tag tag-u">The usual</span><span class="tag tag-n">Whitenot</span>
    <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Compare the usual team night with a Whitenot night">
-   <div class="c-handle" aria-hidden="true"><div class="c-knob"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8l-5 6 5 6M18 8l5 6-5 6"/></svg></div></div>
+   <div class="c-handle" aria-hidden="true"><span class="c-hint">Drag to compare</span><div class="c-knob"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8l-5 6 5 6M18 8l5 6-5 6"/></svg></div></div>
   </div>
   <div class="contrast">
    <div class="u"><h3>The usual</h3><ul><li>Cold pizza and warm soda</li><li>A 47-minute speech</li><li>Half the team leaves at eight</li><li>Nothing to show for it</li></ul></div>
@@ -64,7 +65,7 @@
  </div>
 </section>
 
-<section class="chairs" id="chairs" data-chairs aria-labelledby="ch-h">
+<section class="chairs sheet" id="chairs" data-chairs aria-labelledby="ch-h">
  <div class="wrap">
   <div class="chairs-head">
    <h2 class="d2" id="ch-h">15 chairs.<br>One row.<br>Your people.</h2>
@@ -74,10 +75,10 @@
   <div class="row-ui">
    <div class="row-count" aria-live="polite"><span data-count>1</span><small data-countl>chair</small></div>
    <div class="row-mode">
-    <b data-mode>Solo</b><p data-modep></p>
+    <b data-mode>Solo</b><p data-modep></p><ol class="row-flow" data-rowflow aria-label="How the session flows"></ol><span class="row-time">Plan on 60 to 90 minutes per guest. The dentist sets the session length.</span>
     <label class="vh" for="rowslider">Number of chairs</label>
     <input class="slider" id="rowslider" type="range" min="1" max="15" value="1" step="1">
-    <div class="presets" role="group" aria-label="Quick picks"><button type="button" data-preset-n="1" aria-pressed="false">Solo</button><button type="button" data-preset-n="3" aria-pressed="false">Friends</button><button type="button" data-preset-n="8" aria-pressed="false">Team of 8</button><button type="button" data-preset-n="15" aria-pressed="false">Full row</button></div>
+    <div class="presets" role="group" aria-label="Quick picks"><button type="button" data-preset-n="1" aria-pressed="false">Solo</button><button type="button" data-preset-n="3" aria-pressed="false">Friends</button><button type="button" data-preset-n="8" aria-pressed="false">Team of 8</button><button type="button" data-preset-n="15" aria-pressed="false">Full hall</button></div>
    </div>
    <a class="btn btn-led" href="#book" data-book data-rowbook data-size="1"><span class="dot" aria-hidden="true"></span>Book this chair</a>
   </div>
@@ -97,26 +98,14 @@
    <h2 class="d2" id="fl-h">How the night flows.</h2>
    <p class="lede">About 60 to 90 minutes from the lift to the group photo. One organiser books it, our host runs it.</p>
   </div>
-  <div class="flow-grid">
-   <ol class="flow-steps">
-    <li class="on"><h3>Arrive</h3><p>A quick hello at reception and a short health form on a tablet. The music is already on.</p></li>
-    <li><h3>Lounge and DJ</h3><p>Iced calamansi, fresh mango and pineapple, and room for your whole group. Toast, mingle, take over the lounge.</p></li>
-    <li><h3>A dentist checks everyone</h3><p>A licensed dentist looks at your teeth and gums and reads your form. If whitening isn't right for you today, they tell you why.</p></li>
-    <li><h3>Whiten side by side</h3><p>Into the main hall. Our team protects your gums, applies professional gel and fits a soft LED mouthpiece. Chat, film, or close your eyes.</p></li>
-    <li><h3>Photos, then home</h3><p>A group photo before you go, with professional headshots planned. Simple aftercare tips for the next 48 hours.</p></li>
-   </ol>
-   <div class="flow-pics">
-    <figure class="flow-pic"><img src="./assets/img/arrive.webp" alt="A work team laughing together in the lift on the way up" width="1280" height="720" loading="lazy"><figcaption class="m"><b><span>01</span>Arrive</b>A quick hello at reception and a short health form on a tablet.</figcaption></figure>
-    <figure class="flow-pic"><img src="./assets/img/lounge.webp" alt="Friends dancing and laughing in the lounge while the DJ plays" width="1280" height="720" loading="lazy"><figcaption class="m"><b><span>02</span>Lounge and DJ</b>Iced calamansi, fresh fruit and room for your whole group.</figcaption></figure>
-    <figure class="flow-pic"><img src="./assets/img/dentist.webp" alt="A guest gives a thumbs-up after his dentist check" width="1280" height="720" loading="lazy"><figcaption class="m"><b><span>03</span>A dentist checks everyone</b>Teeth, gums and your form, before any gel goes on.</figcaption></figure>
-    <figure class="flow-pic"><img src="./assets/img/whiten.webp" alt="Two coworkers high-five across their whitening chairs in the main hall at night" width="1280" height="720" loading="lazy"><figcaption class="m"><b><span>04</span>Whiten side by side</b>Professional gel, a soft LED mouthpiece and your people next to you.</figcaption></figure>
-    <figure class="flow-pic"><img src="./assets/img/photos.webp" alt="A guest smiles for his headshot while colleagues cheer" width="1280" height="720" loading="lazy"><figcaption class="m"><b><span>05</span>Photos, then home</b>Group photo, headshots planned, aftercare tips.</figcaption></figure>
-   </div>
+  <div class="cf">
+   <div class="cf-media" aria-hidden="true"><div class="cf-sticky"><figure class="cf-frame on"><img src="./assets/img/arrive.webp" alt="A work team laughing together in the lift on the way up" width="1280" height="720" loading="lazy"><figcaption>Arrive</figcaption></figure><figure class="cf-frame"><img src="./assets/img/lounge.webp" alt="Friends dancing and laughing in the lounge while the DJ plays" width="1280" height="720" loading="lazy"><figcaption>Lounge and DJ</figcaption></figure><figure class="cf-frame"><img src="./assets/img/dentist.webp" alt="A guest gives a thumbs-up after his dentist check" width="1280" height="720" loading="lazy"><figcaption>A dentist checks everyone</figcaption></figure><figure class="cf-frame"><img src="./assets/img/whiten.webp" alt="Two coworkers high-five across their whitening chairs at night" width="1280" height="720" loading="lazy"><figcaption>Whiten side by side</figcaption></figure><figure class="cf-frame"><img src="./assets/img/photos.webp" alt="A guest smiles for his headshot while colleagues cheer" width="1280" height="720" loading="lazy"><figcaption>Photos, then home</figcaption></figure><div class="cf-rail"><i class="on"></i><i></i><i></i><i></i><i></i></div></div></div>
+   <div class="cf-text"><article class="chapter on"><img class="cm" src="./assets/img/arrive.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">01</span><h3>Arrive</h3><p>A quick hello at reception and a short health form. The music is already on.</p></article><article class="chapter"><img class="cm" src="./assets/img/lounge.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">02</span><h3>Lounge and DJ</h3><p>Iced calamansi, fresh mango and pineapple, and room for your whole group. Toast, mingle, take over the lounge.</p></article><article class="chapter"><img class="cm" src="./assets/img/dentist.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">03</span><h3>A dentist checks everyone</h3><p>A licensed dentist looks at your teeth and gums and reads your form. If whitening isn't right for you today, they tell you why.</p></article><article class="chapter"><img class="cm" src="./assets/img/whiten.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">04</span><h3>Whiten side by side</h3><p>Into the main hall. Our team protects your gums, applies professional gel and fits a soft LED mouthpiece. Chat, film, or close your eyes.</p></article><article class="chapter"><img class="cm" src="./assets/img/photos.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">05</span><h3>Photos, then home</h3><p>A group photo before you go, with professional headshots planned. Simple aftercare tips for the next 48 hours.</p></article></div>
   </div>
  </div>
 </section>
 
-<section class="safety" id="safety" aria-labelledby="sf-h">
+<section class="safety sheet light" id="safety" aria-labelledby="sf-h">
  <div class="wrap safety-grid">
   <div>
    <h2 class="d2" id="sf-h">Fun night.<br>Serious about safety.</h2>
@@ -138,7 +127,7 @@
  </div>
 </section>
 
-<section class="packs" id="packages" aria-labelledby="pk-h">
+<section class="packs sheet" id="packages" aria-labelledby="pk-h">
  <div class="wrap">
   <div class="packs-head"><h2 class="d2" id="pk-h">Pick your night.</h2><p class="lede">Every package includes the dentist check. Prices go to the waitlist first, at launch.</p></div>
   <div class="pk-grid">
@@ -162,14 +151,14 @@
  </div>
 </section>
 
-<section class="faq" id="faq" aria-labelledby="fq-h">
+<section class="faq sheet light" id="faq" aria-labelledby="fq-h">
  <div class="wrap faq-grid">
   <div class="faq-side"><h2 class="d2" id="fq-h">Good questions.</h2><p class="lede">Anything else, email <a href="mailto:hello@whitenot.example">hello@whitenot.example</a> and we'll get back to you.</p></div>
   <div><details class="qa"><summary>Does it hurt?<i aria-hidden="true"></i></summary><div class="ans"><p>Most people feel nothing or a light tingle. Some feel short-lived sensitivity. Our team protects your gums, checks on you during the session, and you can stop at any time.</p></div></details><details class="qa"><summary>Will my teeth be sensitive after?<i aria-hidden="true"></i></summary><div class="ans"><p>Some people feel temporary sensitivity for a day or two. It's the most common side effect of whitening and usually fades on its own. Tell the dentist if your teeth are already sensitive.</p></div></details><details class="qa"><summary>Who shouldn't whiten?<i aria-hidden="true"></i></summary><div class="ans"><p>Anyone under 18, anyone pregnant or breastfeeding, and anyone with untreated cavities, gum disease, braces or recent dental work. The dentist checks every guest on the day.</p></div></details><details class="qa"><summary>I have crowns, veneers or fillings.<i aria-hidden="true"></i></summary><div class="ans"><p>Whitening works on natural teeth only. Crowns, veneers and fillings keep their colour, so they may look different after. The dentist will talk you through it.</p></div></details><details class="qa"><summary>How white will my teeth get?<i aria-hidden="true"></i></summary><div class="ans"><p>It depends on your teeth, so we don't promise a number. The dentist tells you what's realistic before you start.</p></div></details><details class="qa"><summary>What's the LED for?<i aria-hidden="true"></i></summary><div class="ans"><p>The LED mouthpiece holds the gel in place and is part of the session. The whitening itself comes from the professional gel, applied under a dentist's supervision.</p></div></details><details class="qa"><summary>How long does a visit take?<i aria-hidden="true"></i></summary><div class="ans"><p>Plan on 60 to 90 minutes, including the lounge, the dentist check and the session. The dentist sets the session length.</p></div></details><details class="qa"><summary>How do group bookings work?<i aria-hidden="true"></i></summary><div class="ans"><p>One organiser books the chairs. Every guest gets their own health form link before the day, so the dentist check on the night is quick.</p></div></details><details class="qa"><summary>Do friends who don't whiten pay?<i aria-hidden="true"></i></summary><div class="ans"><p>Ask us when you book. Friends are welcome in the lounge.</p></div></details><details class="qa"><summary>Where are you?<i aria-hidden="true"></i></summary><div class="ans"><p>Bonifacio Global City, Taguig. We share the exact address with the opening dates.</p></div></details></div>
  </div>
 </section>
 
-<section class="final" aria-labelledby="fn-h">
+<section class="final sheet" aria-labelledby="fn-h">
  <div class="final-bg" aria-hidden="true"><img src="./assets/img/finale.webp" alt="" width="1280" height="720" loading="lazy"></div>
  <div class="wrap">
   <svg class="mk" viewBox="4 22 92 52" aria-hidden="true"><circle cx="10" cy="30" r="4.3" fill="#5B9BFF"/><circle cx="11" cy="44.92" r="4.3" fill="#5B9BFF"/><circle cx="13.96" cy="53.37" r="4.3" fill="#5B9BFF"/><circle cx="18.73" cy="59.33" r="4.3" fill="#5B9BFF"/><circle cx="25.06" cy="63.49" r="4.3" fill="#5B9BFF"/><circle cx="32.64" cy="66.17" r="4.3" fill="#5B9BFF"/><circle cx="41.1" cy="67.61" r="4.3" fill="#5B9BFF"/><circle cx="50" cy="68" r="4.3" fill="#5B9BFF"/><circle cx="58.9" cy="67.61" r="4.3" fill="#5B9BFF"/><circle cx="67.36" cy="66.17" r="4.3" fill="#5B9BFF"/><circle cx="74.94" cy="63.49" r="4.3" fill="#5B9BFF"/><circle cx="81.27" cy="59.33" r="4.3" fill="#5B9BFF"/><circle cx="86.04" cy="53.37" r="4.3" fill="#5B9BFF"/><circle cx="89" cy="44.92" r="4.3" fill="#5B9BFF"/><circle cx="90" cy="30" r="4.3" fill="#5B9BFF"/></svg>
@@ -179,6 +168,8 @@
  </div>
 </section>
 </main>
+<div class="float-book"><a class="btn btn-led" href="#book" data-book><span class="dot" aria-hidden="true"></span>Book your slot</a></div>
+
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><a class="brand" href="./" aria-label="Whitenot home"><svg class="wn-word" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -2 314.0 72" aria-hidden="true"><g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path class="wn-l" d="M5.5 24 V46 C5.5 57 10.5 64 16.5 64 C22.5 64 27.5 57 27.5 46 V36 M27.5 46 C27.5 57 32.5 64 38.5 64 C44.5 64 49.5 57 49.5 46 V24" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M60.5 0 V64 M60.5 44 C60.5 31 66.5 24 75.5 24 C84.5 24 90.5 31 90.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M101.5 26 V64" stroke="#FFFFFF" pathLength="1"/><circle class="wn-dot" cx="101.5" cy="9" r="6.2" fill="#7FB2FF"/><path class="wn-l" d="M118.5 4 V51 C118.5 60 122.5 64 129.5 64 H133.5 M112.5 24 H132.5" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M146.5 44 H183.5 C183.5 31 175.5 24 164.5 24 C152.5 24 144.5 32 144.5 44 C144.5 56 152.5 64 164.5 64 C172.5 64 178.5 60 181.5 54" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M195.5 24 V64 M195.5 44 C195.5 31 201.5 24 210.5 24 C219.5 24 225.5 31 225.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l wn-o" d="M256.5 24 A20 20 0 1 1 256.5 64 A20 20 0 1 1 256.5 24" stroke="#7FB2FF" pathLength="1"/><path class="wn-l" d="M293.5 4 V51 C293.5 60 297.5 64 304.5 64 H308.5 M287.5 24 H307.5" stroke="#FFFFFF" pathLength="1"/></g></svg></a><p>A teeth-whitening venue for teams and friends in Bonifacio Global City. A licensed dentist checks everyone, then you whiten side by side with music on.</p></div>

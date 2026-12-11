@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Team nights for companies | Whitenot BGC</title>
-<meta name="description" content="Plan the team night everyone says yes to. Whitening, music and a licensed dentist for groups of 4 to 15 in BGC, with one booking and one invoice.">
+<meta name="description" content="Plan the team night everyone says yes to. Whitening, music and a licensed dentist for groups of 4 to 15 in BGC, with one booking, one host and one invoice.">
 <meta name="theme-color" content="#03050C">
 <meta property="og:title" content="Team nights for companies | Whitenot BGC">
-<meta property="og:description" content="Plan the team night everyone says yes to. Whitening, music and a licensed dentist for groups of 4 to 15 in BGC, with one booking and one invoice.">
+<meta property="og:description" content="Plan the team night everyone says yes to. Whitening, music and a licensed dentist for groups of 4 to 15 in BGC, with one booking, one host and one invoice.">
 <meta property="og:image" content="../assets/img/hero-poster.webp">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="../assets/img/corp-hero.webp">
+<link rel="preload" as="image" href="../assets/img/corp-arrive.webp">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
@@ -25,13 +25,13 @@
 </div></header>
 <main id="main">
 <section class="c-hero" aria-labelledby="h1">
- <div class="bg" aria-hidden="true"><img src="../assets/img/corp-hero.webp" alt="" width="1280" height="720" fetchpriority="high"></div>
+ <div class="bg" aria-hidden="true"><img src="../assets/img/corp-arrive.webp" alt="" width="1280" height="720" fetchpriority="high"></div>
  <div class="wrap hero-grid">
   <div>
    <span class="live"><span class="pulse" aria-hidden="true"></span>For HR, people and office managers</span>
-   <h1 class="d1" id="h1" style="font-size:clamp(48px,6.6vw,108px)">Plan the team night everyone says yes to.</h1>
-   <p class="lede" style="color:rgba(255,255,255,.85)">Whitening, music and a licensed dentist for groups of 4 to 15 in BGC. Send your date and headcount and we come back with a plan.</p>
-   <div class="uses" aria-label="Good for"><span>Quarter-end celebration</span><span>New-joiner welcome</span><span>Client thank-you</span><span>Women's month</span><span>Year-end</span></div>
+   <h1 class="d1" id="h1" style="font-size:clamp(46px,6.4vw,104px)"><span class="ln"><span>The team night</span></span><span class="ln"><span>everyone</span></span><span class="ln"><span>says yes to.</span></span></h1>
+   <p class="lede" style="color:rgba(255,255,255,.86)">Whitening, a DJ and a licensed dentist for 4 to 15 people in BGC. One booking, one host, one invoice.</p>
+   <div class="uses" aria-label="Good for"><span>Quarter-end</span><span>New-joiner welcome</span><span>Client thank-you</span><span>Women's month</span><span>Year-end</span></div>
   </div>
   <div class="funnel" id="book" data-funnel data-preset="team" aria-label="Team booking request"><noscript><p class="small">Booking needs JavaScript. Email <a href="mailto:hello@whitenot.example">hello@whitenot.example</a> with your date and group size.</p></noscript></div>
  </div>
@@ -39,44 +39,49 @@
 
 <div class="marquee" aria-label="Whitenot at a glance"><div class="mq-track"><div class="mq-set"><span class="mq-item">Up to 15 chairs side by side</span><span class="mq-dot"></span><span class="mq-item">Licensed dentist on site</span><span class="mq-dot"></span><span class="mq-item">Live DJ and a private lounge</span><span class="mq-dot"></span><span class="mq-item">BGC, Metro Manila</span><span class="mq-dot"></span><span class="mq-item">Groups of 1 to 15</span><span class="mq-dot"></span></div><div class="mq-set" aria-hidden="true"><span class="mq-item">Up to 15 chairs side by side</span><span class="mq-dot"></span><span class="mq-item">Licensed dentist on site</span><span class="mq-dot"></span><span class="mq-item">Live DJ and a private lounge</span><span class="mq-dot"></span><span class="mq-item">BGC, Metro Manila</span><span class="mq-dot"></span><span class="mq-item">Groups of 1 to 15</span><span class="mq-dot"></span></div></div></div>
 
-<section class="hr" aria-labelledby="hr-h">
+<section class="planner sheet light" id="planner" data-planner aria-labelledby="pl-h">
+ <div class="wrap pl-grid">
+  <div class="pl-ctrl">
+   <h2 class="d2" id="pl-h">Plan it in 30 seconds.</h2>
+   <p class="lede">Pick your headcount and the occasion. You get the evening, what's included and an HR checklist you can paste straight into Slack or Teams.</p>
+   <label class="pl-label" for="psize">Team size</label>
+   <div class="pl-size"><b data-pcount>10</b><span>people</span></div>
+   <input class="slider" id="psize" data-psize type="range" min="4" max="40" value="10" step="1">
+   <div class="pl-chips" role="group" aria-label="Quick sizes"><button type="button" data-pn="6">6</button><button type="button" data-pn="10">10</button><button type="button" data-pn="15">15, full row</button><button type="button" data-pn="30">30, in rounds</button></div>
+   <span class="pl-label" id="pocc-l">Occasion</span>
+   <div class="pl-chips" role="group" aria-labelledby="pocc-l"><button type="button" data-pocc="Quarter-end" aria-pressed="true">Quarter-end</button><button type="button" data-pocc="New-joiner welcome" aria-pressed="false">New-joiner welcome</button><button type="button" data-pocc="Client thank-you" aria-pressed="false">Client thank-you</button><button type="button" data-pocc="Women's month" aria-pressed="false">Women's month</button><button type="button" data-pocc="Year-end" aria-pressed="false">Year-end</button><button type="button" data-pocc="Birthday" aria-pressed="false">Birthday</button></div>
+  </div>
+  <div class="pl-out" data-pout aria-live="polite">
+   <div class="pl-body">
+    <h3 data-psum>Quarter-end for 10 people</h3>
+    <p class="sub">Sample evening, about 2 hours. Your host and the dentist set the final timing.</p>
+    <ol class="pl-it" data-pit></ol>
+    <div class="pl-cols"><div><h4>What's included</h4><ul data-pinc></ul></div><div><h4>For HR</h4><ul data-phr></ul></div></div>
+   </div>
+   <div class="pl-actions"><button type="button" class="btn btn-copy" data-copy><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6.5" y="6.5" width="10" height="10" rx="2.5"/><path d="M13.5 6.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6.5a2 2 0 0 0 2 2h1.5"/></svg><span>Copy summary for HR</span></button><a class="btn btn-led" href="#book" data-book data-preq data-size="10">Request this night</a></div>
+   <p class="pl-fine"><span data-copystatus class="vh" role="status"></span>Pricing is shared with the waitlist first, at launch.</p>
+  </div>
+ </div>
+</section>
+
+<section class="hr sheet" style="background:var(--night);color:#fff" aria-labelledby="hr-h">
  <div class="wrap hr-grid">
-  <div><h2 class="d2" id="hr-h">Why it works for HR.</h2><p class="lede" style="color:var(--ink-2);margin-top:24px">No trust falls. No 47-minute speech. A night people actually show up for, with something to show for it on Monday.</p></div>
-  <ul class="hr-list">
+  <div><h2 class="d2" id="hr-h">Why HR books it.</h2><p class="lede" style="color:rgba(255,255,255,.78);margin-top:24px">No trust falls. No 47-minute speech. A night people show up for, with something to show for it on Monday.</p></div>
+  <ul class="hr-list dark">
    <li><b>One booking</b><span>You book the chairs and the lounge. Each guest gets their own health form link before the day.</span></li>
-   <li><b>Everyone joins</b><span>No alcohol needed, no physical challenge. It works for the people who skip bar nights.</span></li>
+   <li><b>Everyone joins</b><span>No alcohol needed, nothing physical. It works for the people who skip bar nights.</span></li>
    <li><b>A perk they can see</b><span>Brighter smiles in the group photo, and professional headshots are planned.</span></li>
-   <li><b>Safety handled</b><span>A licensed dentist checks every guest before any whitening. If the dentist says not today, they don't whiten today.</span></li>
+   <li><b>Safety handled</b><span>A licensed dentist checks every guest first. If the dentist says not today, they don't whiten today.</span></li>
    <li><b>Bigger teams</b><span>Up to 15 whiten at once. Larger groups run in rounds while the lounge stays open.</span></li>
   </ul>
  </div>
 </section>
 
-<section class="chairs" id="chairs" data-chairs aria-labelledby="ch-h">
- <div class="wrap">
-  <div class="chairs-head">
-   <h2 class="d2" id="ch-h">Size the row for your team.</h2>
-   <p class="lede">Drag the slider to your headcount. The booking form on this page fills itself in.</p>
-  </div>
-  <div class="row-stage"></div>
-  <div class="row-ui">
-   <div class="row-count" aria-live="polite"><span data-count>1</span><small data-countl>chair</small></div>
-   <div class="row-mode">
-    <b data-mode>Solo</b><p data-modep></p>
-    <label class="vh" for="rowslider">Number of chairs</label>
-    <input class="slider" id="rowslider" type="range" min="1" max="15" value="1" step="1">
-    <div class="presets" role="group" aria-label="Quick picks"><button type="button" data-preset-n="6" aria-pressed="false">Team of 6</button><button type="button" data-preset-n="10" aria-pressed="false">Team of 10</button><button type="button" data-preset-n="15" aria-pressed="false">Full row</button></div>
-   </div>
-   <a class="btn btn-led" href="#book" data-book data-rowbook data-size="1"><span class="dot" aria-hidden="true"></span>Book this chair</a>
-  </div>
- </div>
-</section>
-
-<section class="steps4" aria-labelledby="st-h">
+<section class="steps4 sheet" aria-labelledby="st-h">
  <div class="wrap">
   <h2 class="d2" id="st-h">How booking works.</h2>
   <ol>
-   <li><h3>Send a request</h3><p>Date, headcount and the occasion. Two minutes with the form above.</p></li>
+   <li><h3>Send a request</h3><p>Date, headcount and the occasion. Two minutes with the form at the top.</p></li>
    <li><h3>We confirm the plan</h3><p>Our team confirms the date, the timing and what's included.</p></li>
    <li><h3>Guests get a form</h3><p>Each guest fills in a short health form before the day.</p></li>
    <li><h3>Arrive, we host</h3><p>Lounge, DJ, dentist check, the row, the photo. You just show up.</p></li>
@@ -84,18 +89,19 @@
  </div>
 </section>
 
-<section class="faq" id="faq" aria-labelledby="fq-h">
+<section class="faq sheet light" id="faq" aria-labelledby="fq-h">
  <div class="wrap faq-grid">
   <div class="faq-side"><h2 class="d2" id="fq-h">What HR asks us.</h2><p class="lede">Planning something bigger? Email <a href="mailto:hello@whitenot.example">hello@whitenot.example</a>.</p></div>
   <div><details class="qa"><summary>How many people can come?<i aria-hidden="true"></i></summary><div class="ans"><p>Up to 15 whiten at once in the main hall. Bigger company events run in rounds, and up to 5 can book the private lounge.</p></div></details><details class="qa"><summary>What if someone can't whiten?<i aria-hidden="true"></i></summary><div class="ans"><p>The dentist checks everyone. Anyone who shouldn't whiten that day still enjoys the lounge, the music and the photo.</p></div></details><details class="qa"><summary>Can you invoice the company?<i aria-hidden="true"></i></summary><div class="ans"><p>Company payment details come with the launch. Tell us in your request that you need an invoice.</p></div></details><details class="qa"><summary>Does it hurt?<i aria-hidden="true"></i></summary><div class="ans"><p>Most people feel nothing or a light tingle. Some feel short-lived sensitivity. Our team protects your gums, checks on you during the session, and you can stop at any time.</p></div></details><details class="qa"><summary>Who shouldn't whiten?<i aria-hidden="true"></i></summary><div class="ans"><p>Anyone under 18, anyone pregnant or breastfeeding, and anyone with untreated cavities, gum disease, braces or recent dental work. The dentist checks every guest on the day.</p></div></details><details class="qa"><summary>How long does a visit take?<i aria-hidden="true"></i></summary><div class="ans"><p>Plan on 60 to 90 minutes, including the lounge, the dentist check and the session. The dentist sets the session length.</p></div></details><details class="qa"><summary>What does it cost?<i aria-hidden="true"></i></summary><div class="ans"><p>Pricing is shared with the waitlist first, at launch. Send a request and we'll come back with a plan for your headcount.</p></div></details></div>
  </div>
 </section>
 
-<section class="final" aria-labelledby="fn-h">
+<section class="final sheet" aria-labelledby="fn-h">
  <div class="final-bg" aria-hidden="true"><img src="../assets/img/finale.webp" alt="" width="1280" height="720" loading="lazy"></div>
  <div class="wrap"><svg class="mk" viewBox="4 22 92 52" aria-hidden="true"><circle cx="10" cy="30" r="4.3" fill="#5B9BFF"/><circle cx="11" cy="44.92" r="4.3" fill="#5B9BFF"/><circle cx="13.96" cy="53.37" r="4.3" fill="#5B9BFF"/><circle cx="18.73" cy="59.33" r="4.3" fill="#5B9BFF"/><circle cx="25.06" cy="63.49" r="4.3" fill="#5B9BFF"/><circle cx="32.64" cy="66.17" r="4.3" fill="#5B9BFF"/><circle cx="41.1" cy="67.61" r="4.3" fill="#5B9BFF"/><circle cx="50" cy="68" r="4.3" fill="#5B9BFF"/><circle cx="58.9" cy="67.61" r="4.3" fill="#5B9BFF"/><circle cx="67.36" cy="66.17" r="4.3" fill="#5B9BFF"/><circle cx="74.94" cy="63.49" r="4.3" fill="#5B9BFF"/><circle cx="81.27" cy="59.33" r="4.3" fill="#5B9BFF"/><circle cx="86.04" cy="53.37" r="4.3" fill="#5B9BFF"/><circle cx="89" cy="44.92" r="4.3" fill="#5B9BFF"/><circle cx="90" cy="30" r="4.3" fill="#5B9BFF"/></svg><h2 class="d1" id="fn-h">Book the row for your team.</h2><p class="lede">Send your date and headcount. We'll come back with a plan.</p><a class="btn btn-led" href="#book" data-book data-who="team"><span class="dot" aria-hidden="true"></span>Request a team night</a></div>
 </section>
 </main>
+<div class="float-book"><a class="btn btn-led" href="#book" data-book><span class="dot" aria-hidden="true"></span>Book your slot</a></div>
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div><a class="brand" href="../" aria-label="Whitenot home"><svg class="wn-word" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -2 314.0 72" aria-hidden="true"><g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path class="wn-l" d="M5.5 24 V46 C5.5 57 10.5 64 16.5 64 C22.5 64 27.5 57 27.5 46 V36 M27.5 46 C27.5 57 32.5 64 38.5 64 C44.5 64 49.5 57 49.5 46 V24" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M60.5 0 V64 M60.5 44 C60.5 31 66.5 24 75.5 24 C84.5 24 90.5 31 90.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M101.5 26 V64" stroke="#FFFFFF" pathLength="1"/><circle class="wn-dot" cx="101.5" cy="9" r="6.2" fill="#7FB2FF"/><path class="wn-l" d="M118.5 4 V51 C118.5 60 122.5 64 129.5 64 H133.5 M112.5 24 H132.5" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M146.5 44 H183.5 C183.5 31 175.5 24 164.5 24 C152.5 24 144.5 32 144.5 44 C144.5 56 152.5 64 164.5 64 C172.5 64 178.5 60 181.5 54" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M195.5 24 V64 M195.5 44 C195.5 31 201.5 24 210.5 24 C219.5 24 225.5 31 225.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l wn-o" d="M256.5 24 A20 20 0 1 1 256.5 64 A20 20 0 1 1 256.5 24" stroke="#7FB2FF" pathLength="1"/><path class="wn-l" d="M293.5 4 V51 C293.5 60 297.5 64 304.5 64 H308.5 M287.5 24 H307.5" stroke="#FFFFFF" pathLength="1"/></g></svg></a><p>A teeth-whitening venue for teams and friends in Bonifacio Global City. A licensed dentist checks everyone, then you whiten side by side with music on.</p></div>
