@@ -640,3 +640,4 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 @media (max-width:600px){.funnel{min-height:321px}.vip-form .funnel{min-height:321px}}
 @media (max-width:900px){.chapter h3{color:#fff}.chapter p{color:rgba(255,255,255,.8)}}
 @media (min-width:961px){.vip-form .funnel{min-height:500px}}
+@media (min-width:961px){.vip-form{align-items:flex-start;padding-top:max(140px,calc(50vh - 250px))}}
