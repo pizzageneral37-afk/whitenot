@@ -253,10 +253,12 @@ d.addEventListener('click',function(e){
 /* ---------- nav + floating mobile pill ---------- */
 var nav=d.querySelector('.nav'),pill=d.querySelector('.float-book'),heroEl=d.querySelector('.hero,.c-hero'),fVisible=false;
 if(pill&&funnels[0]&&'IntersectionObserver' in window){new IntersectionObserver(function(es){fVisible=es[0].isIntersecting;onScroll();},{threshold:0.15}).observe(funnels[0].el);}
+var ctaVis=0;
+if(pill&&'IntersectionObserver' in window){var ctaIO=new IntersectionObserver(function(es){es.forEach(function(en){ctaVis+=en.isIntersecting?1:(en.target.__v?-1:0);en.target.__v=en.isIntersecting;});ctaVis=Math.max(0,ctaVis);onScroll();},{threshold:0.01});d.querySelectorAll('main .btn[data-book],main a.btn[href*="book"]').forEach(function(b){if(!pill.contains(b))ctaIO.observe(b);});}
 function onScroll(){
   var y=window.pageYOffset;
   if(nav)nav.classList.toggle('solid',y>40);
-  if(pill){var past=heroEl?y>heroEl.offsetTop+heroEl.offsetHeight-120:y>600;var nearEnd=y+window.innerHeight>d.body.scrollHeight-180;pill.classList.toggle('show',past&&!fVisible&&!nearEnd);}
+  if(pill){var past=heroEl?y>heroEl.offsetTop+heroEl.offsetHeight-120:y>600;var nearEnd=y+window.innerHeight>d.body.scrollHeight-180;pill.classList.toggle('show',past&&!fVisible&&!nearEnd&&!ctaVis);}
 }
 window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
@@ -280,6 +282,14 @@ d.querySelectorAll('[data-compare]').forEach(function(c){
   function set(v){c.style.setProperty('--pos',v+'%');}
   r.addEventListener('input',function(){touched=true;c.classList.add('used');set(r.value);});
   set(r.value);
+  /* touch: drag anywhere horizontally, page still scrolls vertically (touch-action:pan-y) */
+  if(window.PointerEvent){
+    var drag=false;
+    var mv=function(e){var b=c.getBoundingClientRect();var v=Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100));r.value=v;touched=true;c.classList.add('used');set(v);};
+    c.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;drag=true;mv(e);},{passive:true});
+    c.addEventListener('pointermove',function(e){if(drag&&e.pointerType!=='mouse')mv(e);},{passive:true});
+    ['pointerup','pointercancel','pointerleave'].forEach(function(ev){c.addEventListener(ev,function(){drag=false;},{passive:true});});
+  }
   if(!reduce&&'IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){io.disconnect();
       var keys=[[0,50],[.32,26],[.7,74],[1,50]],t0=null,D=2400;
