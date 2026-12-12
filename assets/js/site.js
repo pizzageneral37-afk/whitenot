@@ -35,10 +35,10 @@ function arcSVG(cls,r){
   return s+'</svg>';
 }
 var WHO={
-  solo:{label:'Just me',sub:'1 chair',min:1,max:1,def:1,quick:[]},
-  friends:{label:'Friends or a date',sub:'2 to 3',min:2,max:3,def:2,quick:[2,3]},
-  team:{label:'My team',sub:'4 to 15',min:4,max:15,def:8,quick:[4,6,8,10,12,15]},
-  company:{label:'Company event',sub:'16+ in rounds',min:16,max:200,def:24,quick:[16,20,30,45,60]}
+  solo:{label:'Solo',sub:'1',min:1,max:1,def:1,quick:[]},
+  friends:{label:'Friends',sub:'2–3',min:2,max:3,def:2,quick:[2,3]},
+  team:{label:'Team',sub:'4–15',min:4,max:15,def:8,quick:[4,6,8,10,12,15]},
+  company:{label:'Company',sub:'16+',min:16,max:200,def:24,quick:[16,20,30,45,60]}
 };
 function whoForSize(n){return n<=1?'solo':n<=3?'friends':n<=15?'team':'company';}
 var OCC_SOCIAL=['Birthday','Pre-wedding','Date night','Just because'];
@@ -57,32 +57,32 @@ function buildFunnel(el,idx){
   var timeOpts=TIMES.map(function(o){return '<label class="opt"><input type="radio" name="'+id+'time" value="'+o+'"><span>'+o+'</span></label>';}).join('');
   var dots='';for(var i=0;i<15;i++)dots+='<i></i>';
   el.innerHTML=
-  '<div class="f-head"><div><h2 class="f-title" id="'+id+'t">Request your slot</h2><span class="f-dots" aria-hidden="true">'+dots+'</span></div><span class="f-count" aria-live="polite">Step <b data-n>1</b> of 5</span></div>'+
+  '<div class="f-head"><div><h2 class="f-title" id="'+id+'t">Reserve chairs</h2><span class="f-dots" aria-hidden="true">'+dots+'</span></div><span class="f-count" aria-live="polite">Step <b data-n>1</b> of 5</span></div>'+
   '<div class="f-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>'+
   '<form novalidate aria-labelledby="'+id+'t">'+
    '<fieldset class="f-step" data-s="1"><legend class="f-q">Who\'s coming?</legend><div class="f-opts">'+whoOpts+'</div><p class="err" data-err="who">Pick who\'s coming to continue.</p></fieldset>'+
-   '<div class="f-step" data-s="2"><p class="f-q" id="'+id+'sz">How many people?</p>'+
+   '<div class="f-step" data-s="2"><p class="f-q" id="'+id+'sz">How many?</p>'+
      '<div class="quick" data-quick role="group" aria-label="Quick pick group size"></div>'+
      '<div class="size-row"><button type="button" class="size-btn" data-dec aria-label="One less person">&minus;</button><div class="size-num" aria-live="polite" aria-labelledby="'+id+'sz"><span data-size>8</span><small data-sizel>people</small></div><button type="button" class="size-btn" data-inc aria-label="One more person">+</button>'+arcSVG('mini-arc')+'</div>'+
      '<p class="small muted" data-sizenote style="margin:0 0 12px"></p>'+
-     '<fieldset><legend class="small muted" style="margin-bottom:8px">Occasion (optional)</legend><div class="chips" data-occ></div></fieldset></div>'+
-   '<div class="f-step" data-s="3"><p class="f-q">When would you like to come?</p>'+
-     '<label class="field"><span>Preferred date</span><input class="inp" type="date" name="date" min="'+todayISO()+'"></label>'+
-     '<label class="check" style="margin:-2px 0 14px"><input type="checkbox" name="flex"> My dates are flexible</label>'+
-     '<fieldset><legend class="small muted" style="margin-bottom:8px">Time of day</legend><div class="chips">'+timeOpts+'</div></fieldset>'+
-     '<p class="err" data-err="when">Choose a date (or tick flexible) and a time of day.</p></div>'+
-   '<div class="f-step" data-s="4"><p class="f-q">Where do we confirm?</p>'+
-     '<label class="field"><span>Your name</span><input class="inp" name="name" autocomplete="name" required><span class="err" data-err="name">Enter your name.</span></label>'+
-     '<label class="field"><span>Mobile number</span><span class="phone"><b>+63</b><input class="inp" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="917 123 4567" maxlength="13" required></span><span class="err" data-err="phone">Enter a PH mobile number: 10 digits starting with 9, for example 917 123 4567.</span></label>'+
+     '<fieldset><legend class="small muted" style="margin-bottom:8px">Occasion</legend><div class="chips" data-occ></div></fieldset></div>'+
+   '<div class="f-step" data-s="3"><p class="f-q">When?</p>'+
+     '<label class="field"><span>Date</span><input class="inp" type="date" name="date" min="'+todayISO()+'"></label>'+
+     '<label class="check" style="margin:-2px 0 14px"><input type="checkbox" name="flex"> Flexible</label>'+
+     '<fieldset><legend class="small muted" style="margin-bottom:8px">Time</legend><div class="chips">'+timeOpts+'</div></fieldset>'+
+     '<p class="err" data-err="when">Pick a date (or flexible) and a time.</p></div>'+
+   '<div class="f-step" data-s="4"><p class="f-q">Your details</p>'+
+     '<label class="field"><span>Name</span><input class="inp" name="name" autocomplete="name" required><span class="err" data-err="name">Enter your name.</span></label>'+
+     '<label class="field"><span>Mobile</span><span class="phone"><b>+63</b><input class="inp" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="917 123 4567" maxlength="13" required></span><span class="err" data-err="phone">Use a PH mobile, e.g. 917 123 4567.</span></label>'+
      '<div class="two"><label class="field"><span>Email (optional)</span><input class="inp" name="email" type="email" autocomplete="email"></label>'+
      '<label class="field" data-co><span>Company (optional)</span><input class="inp" name="company" autocomplete="organization"></label></div>'+
      '<span class="err" data-err="email">Check the email address.</span></div>'+
-   '<div class="f-step" data-s="5"><p class="f-q">Check your request</p><dl class="review" data-review></dl>'+
-     '<label class="check"><input type="checkbox" name="ok"> Whitenot can text or email me about this request.</label><p class="err" data-err="ok">Tick the box so we can confirm your slot.</p></div>'+
+   '<div class="f-step" data-s="5"><p class="f-q">Confirm</p><dl class="review" data-review></dl>'+
+     '<label class="check"><input type="checkbox" name="ok"> Text or email me about this request.</label><p class="err" data-err="ok">Tick to continue.</p></div>'+
    '<div class="f-nav"><button type="button" class="btn back" data-back hidden>Back</button><button type="submit" class="btn btn-led" data-next>Continue</button></div>'+
-   '<p class="f-note" data-note>No payment to request. We confirm by text first.</p>'+
+   '<p class="f-note" data-note>No payment to request.</p>'+
   '</form>'+
-  '<div class="f-done" role="status" tabindex="-1">'+arcSVG('',4.2)+'<h3 data-dh>Request received.</h3><p data-dp></p><span class="ref" data-ref></span><br><button type="button" data-again>Make another request</button></div>';
+  '<div class="f-done" role="status" tabindex="-1">'+arcSVG('',4.2)+'<h3 data-dh>Request received.</h3><p data-dp></p><span class="ref" data-ref></span><br><button type="button" data-again>New request</button></div>';
 
   var form=el.querySelector('form'),steps=el.querySelectorAll('.f-step'),bars=el.querySelectorAll('.f-bar i'),hdots=el.querySelectorAll('.f-dots i');
   var nBtn=el.querySelector('[data-next]'),bBtn=el.querySelector('[data-back]'),nEl=el.querySelector('[data-n]');
@@ -113,9 +113,9 @@ function buildFunnel(el,idx){
     var lit=Math.min(st.size,15);
     el.querySelectorAll('.mini-arc circle').forEach(function(c,i){c.classList.toggle('on',i<lit);});
     var qb=q('[data-quick]');
-    qb.innerHTML=w.quick.map(function(n){return '<button type="button" class="qk" data-qk="'+n+'" aria-pressed="'+(n===st.size)+'">'+n+(n===15?' (full row)':'')+'</button>';}).join('');
+    qb.innerHTML=w.quick.map(function(n){return '<button type="button" class="qk" data-qk="'+n+'" aria-pressed="'+(n===st.size)+'">'+n+'</button>';}).join('');
     qb.style.display=w.quick.length?'':'none';
-    var note=st.who==='company'?'Bigger groups whiten in rounds of up to 15 while the lounge stays open.':st.who==='team'?(st.size===15?'The full row. The hall is all yours.':st.size<=5?st.size+' chairs side by side. Up to 5 can take the private lounge.':st.size+' chairs side by side, plus the lounge and DJ.'):st.who==='friends'?'Chairs next to each other. Ask about the private lounge.':'Your own chair, your own playlist.';
+    var note=st.who==='company'?'Rounds of up to 15.':st.who==='team'?(st.size===15?'The full row.':st.size+' chairs side by side.'):st.who==='friends'?'Side by side.':'Your own chair.';
     q('[data-sizenote]').textContent=note;
     renderOcc();
     emit();
@@ -126,7 +126,7 @@ function buildFunnel(el,idx){
     bars.forEach(function(b,i){b.classList.toggle('on',i<n);b.classList.toggle('now',i===n-1);});
     nEl.textContent=n; bBtn.hidden=n===1;
     el.setAttribute('data-step',n);
-    nBtn.textContent=n===5?'Request my slot':'Continue';
+    nBtn.textContent=n===5?'Send request':'Continue';
     if(n===2) renderSize();
     if(n===4) q('[data-co]').style.display=(st.who==='team'||st.who==='company')?'':'none';
     if(n===5) renderReview();
@@ -182,7 +182,7 @@ function buildFunnel(el,idx){
       form.style.display='none';el.querySelector('.f-head').style.display='none';el.querySelector('.f-bar').style.display='none';
       var dn=el.querySelector('.f-done');dn.classList.add('on');el.classList.add('done');
       q('[data-dh]').textContent='Request received, '+st.name.split(' ')[0]+'.';
-      q('[data-dp]').textContent='We\'ll text +63 '+st.phone+' to confirm your '+(st.size>1?st.size+' chairs':'chair')+' before anything is booked. Nothing is charged today.';
+      q('[data-dp]').textContent='We\'ll text +63 '+st.phone+' to confirm. Nothing is charged.';
       q('[data-ref]').textContent='Request '+ref;
       st.done=true;emit();
       dn.focus({preventScroll:true});
@@ -218,7 +218,7 @@ d.querySelectorAll('[data-funnel]').forEach(buildFunnel);
 /* ---------- smooth scroll (Lenis, desktop pointers only) ---------- */
 var lenis=null;
 if(!reduce&&window.Lenis&&window.matchMedia('(hover: hover) and (pointer: fine)').matches){
-  lenis=new Lenis({duration:1.1,smoothWheel:true,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t));}});
+  lenis=new Lenis({duration:1.25,smoothWheel:true,wheelMultiplier:.9,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t));}});
   if(window.gsap&&window.ScrollTrigger){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000);});gsap.ticker.lagSmoothing(0);}
   else{(function raf(t){lenis.raf(t);requestAnimationFrame(raf);})(0);}
 }
@@ -294,10 +294,10 @@ d.querySelectorAll('[data-compare]').forEach(function(c){
 
 /* ---------- chair row (full + mini) ---------- */
 var MODES={
-  solo:{name:'Solo',desc:'One chair, your own playlist, an hour that\'s just for you.',flow:['Check-in','Dentist check','Your chair','Aftercare tips']},
-  friends:{name:'Friends',desc:'Chairs side by side. Catch up while you whiten.',flow:['Lounge drinks','Dentist check','Side by side','Photo together']},
-  team:{name:'Team Night',desc:'Lounge and DJ, a dentist check for everyone, then the row lights up for your team.',flow:['Lounge and DJ','Dentist checks','The row lights up','Group photo']},
-  full:{name:'Full Hall Buyout',desc:'All 15 chairs and the whole venue for your group.',flow:['Venue is yours','DJ set','Checks in small groups','Full-row photo']}
+  solo:{name:'Solo',desc:'Your chair, your playlist.',flow:['Check-in','Dentist check','Your chair','Aftercare tips']},
+  friends:{name:'Friends',desc:'Side by side.',flow:['Lounge drinks','Dentist check','Side by side','Photo together']},
+  team:{name:'Team Night',desc:'Lounge, DJ, then the row lights up.',flow:['Lounge and DJ','Dentist checks','The row lights up','Group photo']},
+  full:{name:'Full Hall Buyout',desc:'All 15 chairs. The whole venue.',flow:['Venue is yours','DJ set','Checks in small groups','Full-row photo']}
 };
 function modeFor(v){return v<=1?'solo':v<=3?'friends':v<15?'team':'full';}
 function chairRowSVG(mini){
@@ -358,7 +358,7 @@ d.querySelectorAll('[data-chairs]').forEach(function(sec){
     cnt.textContent=v;cl.textContent=v===1?'chair':'chairs';
     var m=MODES[modeFor(v)];
     if(modeB.textContent!==m.name){modeB.textContent=m.name;flowEl.innerHTML=m.flow.map(function(f,i){return '<li style="--i:'+i+'">'+f+'</li>';}).join('');}
-    modeP.textContent=m.desc+(v>=4&&v<=5?' Up to 5 can also take the private lounge.':'');
+    modeP.textContent=m.desc;
     cta.textContent=v===1?'Book this chair':v===15?'Book the full hall':'Book these '+v+' chairs';
     cta.setAttribute('data-size',v);
     presets.forEach(function(p){p.setAttribute('aria-pressed',String(+p.getAttribute('data-preset-n')===v));});
@@ -417,12 +417,12 @@ d.querySelectorAll('[data-planner]').forEach(function(pl){
   var sl=pl.querySelector('[data-psize]'),out=pl.querySelector('[data-pout]'),cnt=pl.querySelector('[data-pcount]'),copyBtn=pl.querySelector('[data-copy]'),reqBtn=pl.querySelector('[data-preq]'),status=pl.querySelector('[data-copystatus]');
   var occ='Quarter-end';
   var LINES={
-    'Quarter-end':'Toast the quarter, then the DJ takes over.',
-    'New-joiner welcome':'Two-minute welcome for the new faces, then music.',
-    'Client thank-you':'A short thank-you toast for your guests.',
-    "Women's month":'A toast to the women of the team.',
-    'Year-end':'Year-end toast, then the DJ set turns up.',
-    'Birthday':'A birthday toast in the lounge.'
+    'Quarter-end':'Toast the quarter.',
+    'New-joiner welcome':'Welcome the new faces.',
+    'Client thank-you':'A thank-you toast.',
+    "Women's month":'A toast to the women.',
+    'Year-end':'Year-end toast.',
+    'Birthday':'A birthday toast.'
   };
   function plan(){
     var n=+sl.value,big=n>15;
@@ -431,15 +431,15 @@ d.querySelectorAll('[data-planner]').forEach(function(pl){
     sl.style.setProperty('--fill',((n-4)/(40-4)*100)+'%');
     sl.setAttribute('aria-valuetext',n+' people');
     var it=[
-      ['0:00','Arrive','Quick check-in at reception. Health forms are filled in ahead through each guest\'s link.'],
-      ['0:15','Lounge and DJ',LINES[occ]+' Drinks and fresh fruit are out.'],
-      ['0:30','Dentist checks','A licensed dentist checks every guest in small groups while the lounge stays on.'],
-      ['0:50',big?'Whitening in rounds':'The row lights up',big?'Up to 15 whiten side by side per round. Everyone else stays in the lounge.':n+' chairs side by side, music on, phones out.'],
-      ['1:40','Group photo','The whole team in one frame. Professional headshots are planned.'],
-      ['2:00','Aftercare and home','Simple tips for the next 48 hours.']
+      ['0:00','Arrive','Check-in. Forms done ahead.'],
+      ['0:15','Lounge and DJ',LINES[occ]],
+      ['0:30','Dentist checks','Everyone, in small groups.'],
+      ['0:50',big?'Whitening in rounds':'The row lights up',big?'Up to 15 per round.':n+' chairs, side by side.'],
+      ['1:40','Group photo','The whole team, one frame.'],
+      ['2:00','Home','Aftercare tips.']
     ];
-    var inc=['Private use of the lounge for your group','DJ and music','Dentist check for every guest','Whitening side by side','Drinks and fresh fruit','A host who runs the night'];
-    var hr=['One booking, one host, one invoice (details at launch)','Licensed dentist on site the whole session','Zero awkward icebreakers','Guests who can\'t whiten still join the lounge','No alcohol needed, nothing physical'];
+    var inc=['Private lounge','DJ','Dentist check for all','Whitening side by side','Drinks and fruit','A host'];
+    var hr=['One booking, one invoice (at launch)','Licensed dentist on site','No icebreakers','Non-whiteners still join','No alcohol needed'];
     out.querySelector('[data-psum]').textContent=occ+' for '+label+(big?', in rounds of up to 15':'');
     out.querySelector('[data-pit]').innerHTML=it.map(function(r){return '<li><time>'+r[0]+'</time><div><b>'+r[1]+'</b><span>'+esc(r[2])+'</span></div></li>';}).join('');
     out.querySelector('[data-pinc]').innerHTML=inc.map(function(x){return '<li>'+x+'</li>';}).join('');
@@ -448,7 +448,7 @@ d.querySelectorAll('[data-planner]').forEach(function(pl){
       it.map(function(r){return '- '+r[0]+' '+r[1]+': '+r[2];}).join('\n')+'\n\nIncluded:\n'+inc.map(function(x){return '- '+x;}).join('\n')+'\n\nFor HR:\n'+hr.map(function(x){return '- '+x;}).join('\n')+'\n\nPricing: shared at launch.\nRequest a date: '+location.origin+location.pathname;
     pl.setAttribute('data-text',txt);
     reqBtn.setAttribute('data-size',Math.min(n,200));reqBtn.setAttribute('data-occasion',occ);
-    reqBtn.textContent='Request this night for '+n;
+    reqBtn.textContent='Request for '+n;
     out.classList.remove('swap');void out.offsetWidth;out.classList.add('swap');
   }
   sl.addEventListener('input',plan);
@@ -456,7 +456,7 @@ d.querySelectorAll('[data-planner]').forEach(function(pl){
   pl.querySelectorAll('[data-pn]').forEach(function(b){b.addEventListener('click',function(){sl.value=b.getAttribute('data-pn');plan();});});
   copyBtn.addEventListener('click',function(){
     var t=pl.getAttribute('data-text');
-    function ok(){copyBtn.classList.add('ok');copyBtn.querySelector('span').textContent='Copied. Paste it in Slack or Teams';status.textContent='Plan copied to clipboard';setTimeout(function(){copyBtn.classList.remove('ok');copyBtn.querySelector('span').textContent='Copy summary for HR';},2600);track('planner_copy',{});}
+    function ok(){copyBtn.classList.add('ok');copyBtn.querySelector('span').textContent='Copied';status.textContent='Plan copied to clipboard';setTimeout(function(){copyBtn.classList.remove('ok');copyBtn.querySelector('span').textContent='Copy for HR';},2600);track('planner_copy',{});}
     function fb(){var ta=d.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';d.body.appendChild(ta);ta.select();try{d.execCommand('copy');ok();}catch(e){}d.body.removeChild(ta);}
     if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb();
   });
@@ -470,11 +470,11 @@ if(window.gsap&&!reduce){
   if(lines.length){
     var tl=G.timeline({defaults:{ease:'expo.out'}});
     var Q=function(sel){return Array.prototype.slice.call(d.querySelectorAll(sel));};
-    tl.from(lines,{yPercent:110,duration:1.1,stagger:.09});
-    if(Q('.live').length) tl.from(Q('.live'),{opacity:0,y:10,duration:.6},.1);
-    var sub=Q('.hero .lede, .hero .lede-m, .hero-ctas, .hero-foot, .c-hero .lede, .uses, .vip .lede');
-    if(sub.length) tl.from(sub,{opacity:0,y:16,duration:.8,stagger:.06},.45);
-    if(Q('[data-funnel]').length) tl.from(Q('[data-funnel]'),{opacity:0,y:30,scale:.98,duration:1},.35);
+    tl.from(lines,{yPercent:112,duration:1.5,stagger:.12});
+    if(Q('.eyebrow').length) tl.from(Q('.eyebrow'),{opacity:0,y:8,duration:1.2,ease:'power3.out'},.05);
+    var sub=Q('.sub7, .scroll-cue');
+    if(sub.length) tl.from(sub,{opacity:0,y:14,duration:1.2,stagger:.1,ease:'power3.out'},.55);
+    if(Q('.hero [data-funnel], .c-hero [data-funnel]').length) tl.from(Q('.hero [data-funnel], .c-hero [data-funnel]'),{opacity:0,y:26,duration:1.4,ease:'power3.out'},.4);
   }
   var mqTrack=d.querySelector('.mq-track');
   if(mqTrack){
@@ -494,6 +494,14 @@ if(window.gsap&&!reduce){
        .fromTo(ilm,{'--il-y':'18%','--il-x':'22%','--il-r':'32px','--il-s':1.18},{'--il-y':'0%','--il-x':'0%','--il-r':'0px','--il-s':1,ease:'none',duration:1})
        .from(il.querySelector('.il-text'),{opacity:0,y:60,duration:.5,ease:'none'},.35);
     }
+    /* staggered micro-reveals */
+    var rv=Q('main section:not(.hero):not(.c-hero):not(.vip) .d2, .versus .lede, .chairs .lede, .flow-head .lede, .safety .lede, .packs .lede, .pl-ctrl .lede, .pk, .hr-list li, .steps4 li, .points li, .contrast ul li');
+    if(rv.length){
+      G.set(rv,{opacity:0,y:26});
+      ScrollTrigger.batch(rv,{start:'top 90%',once:true,onEnter:function(b){G.to(b,{opacity:1,y:0,duration:1.15,ease:'power3.out',stagger:.07,overwrite:true});}});
+    }
+    var hm=d.querySelector('.hero-media');
+    if(hm) G.to(hm,{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:.8}});
     var fb=d.querySelector('.final-bg');
     if(fb) G.fromTo(fb,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:'.final',start:'top bottom',end:'bottom top',scrub:true}});
     var cb=d.querySelector('.c-hero .bg img');
