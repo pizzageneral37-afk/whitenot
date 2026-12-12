@@ -18,15 +18,17 @@ const safe = (f) => { try { return f(); } catch (e) { S.errors.push(String(e && 
 /* gate: after load + idle, or on first interaction (keeps LCP/TBT clean) */
 let release; const gate = new Promise((r) => (release = r));
 const kick = () => release();
-['pointerdown', 'keydown', 'touchstart', 'wheel'].forEach((ev) => addEventListener(ev, kick, { passive: true, once: true }));
-const afterLoad = () => setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(kick, { timeout: 2500 }) : kick()), mobile ? 2600 : 1400);
+['pointermove', 'pointerdown', 'keydown', 'touchstart', 'wheel', 'scroll'].forEach((ev) => addEventListener(ev, kick, { passive: true, once: true }));
+/* nobody touched the page: start anyway once the main thread is idle well after load */
+const afterLoad = () => setTimeout(() => (window.requestIdleCallback ? requestIdleCallback(kick, { timeout: 3000 }) : kick()), 6000);
 if (d.readyState === 'complete') afterLoad(); else addEventListener('load', afterLoad);
 
-if (!glOK()) d.documentElement.classList.add('no-gl');
-else {
+/* no WebGL context is created before the gate, so first paint and TBT stay clean */
+gate.then(() => { if (glOK()) start(); else d.documentElement.classList.add('no-gl'); });
+function start() {
   S.ok = true;
   /* 1) hero LED shader + motes on /, /corporate/, /book/ */
-  gate.then(load).then((m) => {
+  load().then((m) => {
     [['.hero', { mask: [0.3, 0.52, 0.72] }], ['.c-hero', { mask: [0.3, 0.55, 0.72], intensity: 0.95 }], ['.vip', { mask: [0.35, 0.72, 0.6], intensity: 0.9 }]]
       .forEach(([sel, o]) => d.querySelectorAll(sel).forEach((h) => safe(() => { m.initHero(h, Object.assign({ reduce, mobile }, o)); S.hero++; })));
   }).catch(() => {});
@@ -39,7 +41,7 @@ else {
     const io = new IntersectionObserver((es) => {
       if (!es.some((e) => e.isIntersecting)) return;
       io.disconnect();
-      gate.then(load).then((m) => safe(() => {
+      load().then((m) => safe(() => {
         const ctl = m.initChairs(stage, { mini, reduce, mobile, n: src.wnN || 0, pick: (n) => sec && sec.wnSet && sec.wnSet(n, true) });
         src.addEventListener('wn:chairs', (e) => ctl.set(e.detail.n, e.detail.user));
         ctl.set(src.wnN || 0, false);
