@@ -700,8 +700,8 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .opt input:checked+span em{color:var(--glow)}
 .f-note{font-size:12px;color:rgba(255,255,255,.42);margin-top:16px}
 .f-nav .btn{--h:52px}
-.funnel{min-height:0}
-@media (min-width:1081px){.hero .funnel,.c-hero .funnel{min-height:426px}}
+.funnel,.vip-form .funnel{min-height:490px}
+@media (max-width:700px){.funnel,.vip-form .funnel{min-height:341px}}
 /* quieter sections, more air */
 .lede{max-width:34em}
 .d2{font-size:clamp(44px,5.6vw,92px)}
