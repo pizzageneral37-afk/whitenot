@@ -363,8 +363,10 @@ d.querySelectorAll('[data-chairs]').forEach(function(sec){
     cta.setAttribute('data-size',v);
     presets.forEach(function(p){p.setAttribute('aria-pressed',String(+p.getAttribute('data-preset-n')===v));});
     if(stage.scrollWidth>stage.clientWidth+4){var sv=stage.querySelector('svg'),cx=(58+(v-1)*98.857)/1500*sv.getBoundingClientRect().width;stage.scrollTo({left:Math.max(0,cx-stage.clientWidth/2),behavior:reduce||!fromUser?'auto':'smooth'});}
-    cur=v;
+    cur=v;sec.wnN=v;
+    sec.dispatchEvent(new CustomEvent('wn:chairs',{detail:{n:v,user:!!fromUser}}));
   }
+  sec.wnSet=set;
   slider.addEventListener('input',function(){set(+slider.value,true);});
   chairs.forEach(function(c){
     c.addEventListener('click',function(){set(+c.getAttribute('data-i'),true);});
@@ -389,6 +391,7 @@ d.querySelectorAll('[data-vip]').forEach(function(v){
   f.addEventListener('wn:state',function(e){
     var s=e.detail,lit=s.who?Math.min(s.size||WHO[s.who].def,15):0;
     light(lit);
+    if(stage&&stage.wnN!==lit){stage.wnN=lit;stage.dispatchEvent(new CustomEvent('wn:chairs',{detail:{n:lit,user:true}}));}
     var m=s.who?MODES[modeFor(Math.min(s.size||WHO[s.who].def,15))]:null;
     var setv=function(k,val){var x=F(k);if(!x)return;x.textContent=val||'Not set yet';x.classList.toggle('empty',!val);};
     setv('mode',m?(s.who==='company'?'Company event':m.name):'');
