@@ -931,3 +931,4 @@ img,svg,video,canvas{max-width:100%}
  .vip-form{padding:4px 14px calc(28px + env(safe-area-inset-bottom))!important}
 }
 @media (max-width:899.98px){.gl-chairs{-webkit-mask-image:linear-gradient(180deg,transparent,#000 8%,#000 90%,transparent);mask-image:linear-gradient(180deg,transparent,#000 8%,#000 90%,transparent)}}
+@media (max-width:960px){.vip-page .vipbar{display:none}.vip-page:has(.funnel[data-step]:not([data-step="1"])) .vipbar{display:flex}}
