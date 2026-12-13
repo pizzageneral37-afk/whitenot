@@ -101,6 +101,8 @@ addEventListener('keydown',function(e){if(e.key==='Escape'){closeSheet();closeMe
 $$('[data-book]').forEach(function(b){b.addEventListener('click',function(){openSheet({step:1});});});
 $$('[data-book-n]').forEach(function(b){b.addEventListener('click',function(){openSheet({n:S.n,step:3});});});
 
+/* tiers */
+$$('[data-tier]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.tier,p=PKG[k];openSheet({n:p.def,pkg:k,step:p.min===p.max?3:2});});});
 /* picker */
 $$('[data-n-range]').forEach(function(r){r.addEventListener('input',function(){set({n:+r.value});});});
 $$('[data-preset]').forEach(function(b){b.addEventListener('click',function(){set({n:+b.dataset.preset});});});
