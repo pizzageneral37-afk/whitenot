@@ -1,161 +1,78 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
-<title>Whitenot · Teeth whitening for groups in BGC</title>
-<meta name="description" content="A bright whitening venue in BGC for friends and teams. DJ, drinks, a licensed dentist and fifteen chairs in one row.">
-<meta name="theme-color" content="#FAF9F6">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/InstrumentSerif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/InstrumentSerif-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/hero_venue-m.webp" media="(max-width:899px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/img/hero_venue.webp" media="(min-width:900px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/css/site.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="hd"><div class="wrap">
-<a class="mark" href="" aria-label="whitenot home">whitenot</a>
-<nav class="nav" aria-label="Main">
-<a href="#night">The night</a><a href="#room">The room</a><a href="corporate/">Corporate</a>
-</nav>
-<button class="menu-btn" type="button" data-menu-open aria-controls="menu">Menu</button>
-<a class="btn btn-sm" href="book/" data-reserve>Reserve</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Whitenot · 15 chairs. One night.</title><meta name="description" content="A whitening night out in BGC, Metro Manila. Fifteen chairs, a DJ, drinks and a licensed dentist."><meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css"><link rel="preload" as="image" href="assets/img/poster-720.webp" media="(max-width:699px)"><link rel="preload" as="image" href="assets/img/poster-1280.webp" media="(min-width:700px)"></head>
+<body><header class="hd"><div class="wrap">
+<a class="wm" href="./" aria-label="whitenot home">whitenot</a>
+<nav class="nav" aria-label="Main"><a href="#night">The Night</a><a href="#chairs">15 Chairs</a><a href="corporate/">Corporate</a></nav>
+<div class="hd-r"><button class="menu-b" type="button" data-menu-open aria-label="Open menu">Menu</button><button class="btn" type="button" data-book>Reserve</button></div>
 </div></header>
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" inert>
-<div class="menu-top"><span class="mark">whitenot</span><button class="x" type="button" data-menu-close aria-label="Close menu">&times;</button></div>
-<nav aria-label="Mobile"><a href="">Home</a><a href="#night">The night</a><a href="#room">The room</a><a href="corporate/">Corporate</a></nav>
-<div class="menu-foot"><a class="btn btn-wide" href="book/" data-reserve>Reserve chairs</a><a class="tlink" href="mailto:hello@whitenot.example">hello@whitenot.example</a></div>
-</div>
-<main id="main">
-<section class="hero" aria-labelledby="h1">
-<div class="hero-photo"><picture><source media="(max-width:899px)" srcset="assets/img/hero_venue-m.webp"><img src="assets/img/hero_venue.webp" alt="Four friends laughing with drinks in a bright white lounge above the BGC skyline" width="864" height="1152" fetchpriority="high"></picture><p class="cap">Concept visual, the lounge</p></div>
-<div class="hero-dock rise">
-<p class="meta">BGC · Metro Manila</p>
-<h1 id="h1">Fifteen chairs.<br><em>One night.</em></h1>
-<p class="lede">DJ, drinks, a licensed dentist, and a room built for groups.</p>
-<div class="hero-cta"><a class="btn btn-wide" href="book/" data-reserve>Reserve chairs</a><div class="hero-links"><a class="tlink" href="corporate/">Corporate events</a><a class="tlink" href="#room">See the room</a></div></div>
-<div class="hero-desk">
-<div class="fn-root">
-<form class="fn" novalidate aria-label="Reserve chairs">
-<div class="fn-top"><p class="fn-count"><span data-stepnum>Step 1</span> of 5</p><div class="fn-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
-<fieldset class="fn-step"><legend class="fn-q">Who's coming?</legend>
-<div class="tiles"><button type="button" class="tile" data-pkg="solo" aria-pressed="false"><b>Solo</b><span>1 chair</span></button><button type="button" class="tile" data-pkg="friends" aria-pressed="false"><b>Friends</b><span>2 to 3 chairs</span></button><button type="button" class="tile" data-pkg="team" aria-pressed="false"><b>Team Night</b><span>4 to 14 chairs</span></button><button type="button" class="tile" data-pkg="full" aria-pressed="false"><b>Full Venue</b><span>All 15 chairs</span></button></div>
-<div class="stepper" hidden><span>Chairs</span><div><button type="button" data-dec aria-label="One chair fewer">&minus;</button><output aria-live="polite">2</output><button type="button" data-inc aria-label="One chair more">+</button></div></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">When?</legend>
-<div class="fld"><label for="hero-date">Date</label><input id="hero-date" type="date" data-k="date"></div>
-<div class="tiles tiles3" role="group" aria-label="Time"><button type="button" class="tile" data-time="Afternoon" aria-pressed="false"><b>Afternoon</b></button><button type="button" class="tile" data-time="Evening" aria-pressed="false"><b>Evening</b></button><button type="button" class="tile" data-time="Late" aria-pressed="false"><b>Late</b></button><span aria-hidden="true"></span></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">What's the occasion?</legend>
-<div class="tiles tiles3"><button type="button" class="tile" data-occ="Just because" aria-pressed="false"><b>Just because</b></button><button type="button" class="tile" data-occ="Birthday" aria-pressed="false"><b>Birthday</b></button><button type="button" class="tile" data-occ="Wedding party" aria-pressed="false"><b>Wedding party</b></button><button type="button" class="tile" data-occ="Team night" aria-pressed="false"><b>Team night</b></button></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">Where do we text you?</legend>
-<div class="fld"><label for="hero-name">Name</label><input id="hero-name" data-k="name" autocomplete="name"></div>
-<div class="fld"><label for="hero-phone">Mobile</label><div class="ph-in"><b>+63</b><input id="hero-phone" data-k="phone" inputmode="tel" autocomplete="tel-national" placeholder="917 123 4567"></div></div>
-<div class="fld"><label for="hero-email">Email (optional)</label><input id="hero-email" type="email" data-k="email" autocomplete="email"></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">Look right?</legend>
-<dl class="review"></dl>
-<p class="fn-note">Nothing is charged. We text you to confirm.</p>
-</fieldset>
-<p class="fn-err" role="alert"></p>
-<div class="fn-nav"><button type="button" class="fn-back" data-back hidden>Back</button><button type="submit" class="btn" data-next>Continue</button></div>
-</form>
-<div class="fn-done" hidden tabindex="-1"><span class="tick" aria-hidden="true">&#10003;</span><h3>Request received, <span data-dname></span>.</h3><p>We'll text +63 <span data-dphone></span> to confirm your chairs. Nothing is charged.</p><p class="fn-note" data-dref></p><button type="button" class="btn btn-line" data-restart>Start a new request</button></div>
-</div></div>
-</div>
-</section>
+<div class="menu" id="menu" inert aria-label="Menu"><div class="menu-top"><a class="wm" href="./">whitenot</a><button class="x" type="button" data-menu-close aria-label="Close menu">×</button></div>
+<nav><a href="#night">The Night</a><a href="#chairs">15 Chairs</a><a href="corporate/">Corporate</a><a href="book/">Reserve</a></nav>
+<a class="btn" href="book/">Reserve chairs</a></div>
+<main>
+<section class="hero"><div class="wrap"><span class="micro">BGC · Metro Manila</span>
+<h1 class="h1"><span class="ln"><span>15 chairs.</span></span><span class="ln"><span>One night.</span></span></h1>
+<p class="sub">BGC, Metro Manila. DJ, drinks, licensed dentist.</p>
+<div class="cta"><button class="btn" type="button" data-book>Reserve chairs</button><a class="link" href="corporate/">Corporate events →</a></div></div>
+<div class="film"><div class="film-in" data-film><picture><source media="(max-width:699px)" srcset="assets/img/poster-720.webp"><img src="assets/img/poster-1280.webp" alt="Guests in a bright white lounge, a DJ, and a row of white chairs with blue lamps" width="1280" height="704" fetchpriority="high"></picture>
+<video muted loop playsinline preload="none" aria-hidden="true" data-src-d="assets/video/hero-1280.mp4" data-src-m="assets/video/hero-540.mp4"></video></div></div></section>
 
-<section class="sec" id="night" aria-labelledby="night-h">
-<div class="wrap sec-head"><h2 id="night-h">How the night goes.</h2><p class="lede">Come together, whiten side by side, stay for the music.</p></div>
-<div data-look>
-<div class="look">
-<figure><div class="ph"><img src="assets/img/lounge_dj.webp" alt="Colleagues toasting with iced calamansi at a white marble bar, a DJ behind them" width="900" height="675" loading="lazy" decoding="async"></div><figcaption><b>Arrive</b><span>Calamansi at the bar, the DJ already playing.</span></figcaption></figure>
-<figure><div class="ph"><img src="assets/img/dentist_check.webp" alt="A smiling dentist in a white coat talking with a guest in a sunlit room" width="900" height="675" loading="lazy" decoding="async"></div><figcaption><b>A quick check</b><span>A licensed dentist sees every guest first.</span></figcaption></figure>
-<figure><div class="ph"><img src="assets/img/hall_row-m.webp" alt="A long curved row of white reclining chairs facing tall windows" width="900" height="506" loading="lazy" decoding="async"></div><figcaption><b>The row</b><span>Side by side, LED mouthpieces in.</span></figcaption></figure>
-<figure><div class="ph"><img src="assets/img/photo_wall.webp" alt="Four friends laughing against a white stone wall, one holding an instant photo" width="720" height="960" loading="lazy" decoding="async"></div><figcaption><b>After</b><span>Photos, music, then home.</span></figcaption></figure>
-</div>
-<div class="look-foot"><p class="count" aria-live="polite">1 / 4</p><div class="look-arrows"><button type="button" data-dir="-1" aria-label="Previous photo">&lsaquo;</button><button type="button" data-dir="1" aria-label="Next photo">&rsaquo;</button></div></div>
-</div>
-</section>
+<section class="sec" id="chairs"><div class="wrap"><div class="sec-hd c"><h2 class="h2">Pick your row.</h2><p class="lead">Tap a chair. Bring who you like.</p></div>
+<div class="stage " data-studio><picture><source media="(max-width:699px)" srcset="assets/img/studio-m.webp"><img class="poster" src="assets/img/studio-d.webp" alt="Fifteen white reclining chairs in an arc, eight with cobalt lamps on" width="1600" height="760" loading="lazy" decoding="async"></picture></div>
+<div class="ctl" data-picker><p class="read" aria-live="polite"><span data-n-out>8</span> chairs <em>· <span data-pkg-out>Team Night</span></em></p>
+<div class="rng"><label class="sr" for="chairs-r">Chairs</label><input id="chairs-r" type="range" min="1" max="15" value="8" data-n-range></div>
+<div class="seg" role="group" aria-label="Quick pick"><button type="button" data-preset="1" aria-pressed="false">1</button><button type="button" data-preset="3" aria-pressed="false">3</button><button type="button" data-preset="8" aria-pressed="true">8</button><button type="button" data-preset="15" aria-pressed="false">15</button></div>
+<button class="btn" type="button" data-book-n>Reserve <span data-n-out>8</span> chairs</button></div></div></section>
 
-<section class="sec stone" id="room" aria-labelledby="room-h">
-<div class="wrap">
-<div class="sec-head"><h2 id="room-h">Pick your seats.</h2><p class="lede">Tap a chair or slide. Your group lights up.</p></div>
-<div class="plan-grid">
-<div class="plan-top"><div class="readout" aria-live="polite"><span class="n" data-ro-n>4</span><span class="t"><b data-ro-pkg>Team Night</b><span data-ro-sub>Chairs 1 to 4 are yours</span></span></div>
-<div><label class="meta" for="rng">Chairs</label><input class="range" id="rng" aria-label="Chairs" type="range" min="1" max="15" value="4" data-range><div class="range-ends" aria-hidden="true"><span>1</span><span>15</span></div></div>
-</div>
-<div class="plan-box plan" data-plan></div>
-<div class="plan-bot"><div class="pk-list"><button type="button" data-pk="solo" aria-pressed="false"><b>Solo</b><span>1 chair</span></button><button type="button" data-pk="friends" aria-pressed="false"><b>Friends</b><span>2 to 3</span></button><button type="button" data-pk="team" aria-pressed="false"><b>Team Night</b><span>4 to 14</span></button><button type="button" data-pk="full" aria-pressed="false"><b>Full Venue</b><span>All 15</span></button></div>
-<a class="btn btn-wide" href="book/" data-reserve data-plan-reserve>Reserve 4 chairs</a>
+<section class="sec tight" id="night"><div class="wrap"><div class="sec-hd"><h2 class="h2">The Night.</h2><p class="lead">Not a clinic. A night out.</p></div>
+<div class="look" data-look>
+<article class="card"><div class="ph"><img src="assets/img/hero_venue.webp" srcset="assets/img/hero_venue-s.webp 640w, assets/img/hero_venue.webp 864w" sizes="(min-width:900px) 40vw, 78vw" alt="Friends talking in a bright lounge above the city" width="864" height="1152" loading="lazy" decoding="async"></div><div class="cap"><h3>The lounge</h3><p>Arrive, grab a drink, meet up.</p></div></article>
+<article class="card"><div class="ph"><img src="assets/img/hall_row.webp" srcset="assets/img/hall_row-s.webp 640w, assets/img/hall_row.webp 1100w" sizes="(min-width:900px) 28vw, 78vw" alt="A long curved row of white reclining chairs" width="1100" height="619" loading="lazy" decoding="async"></div><div class="cap"><h3>The chair hall</h3><p>Fifteen chairs, side by side.</p></div></article>
+<article class="card"><div class="ph"><img src="assets/img/lounge_dj.webp" srcset="assets/img/lounge_dj-s.webp 640w, assets/img/lounge_dj.webp 1100w" sizes="(min-width:900px) 28vw, 78vw" alt="Friends toasting with calamansi drinks, a DJ behind them" width="1100" height="825" loading="lazy" decoding="async"></div><div class="cap"><h3>Calamansi bar and DJ</h3><p>Cold drinks. Live set.</p></div></article>
+<article class="card"><div class="ph"><img src="assets/img/dentist_check.webp" srcset="assets/img/dentist_check-s.webp 640w, assets/img/dentist_check.webp 1100w" sizes="(min-width:900px) 28vw, 78vw" alt="A dentist speaking with a guest" width="1100" height="825" loading="lazy" decoding="async"></div><div class="cap"><h3>Dentist check</h3><p>A licensed dentist sees you first.</p></div></article>
+<article class="card"><div class="ph"><img src="assets/img/photo_wall.webp" srcset="assets/img/photo_wall-s.webp 640w, assets/img/photo_wall.webp 864w" sizes="(min-width:900px) 28vw, 78vw" alt="A group of friends posing for a photo" width="864" height="1152" loading="lazy" decoding="async"></div><div class="cap"><h3>The group photo</h3><p>Everyone in one frame.</p></div></article>
+</div><div class="dots" aria-hidden="true" data-dots></div></div></section>
 
-</div>
-</div>
-</div>
-</section>
+<section class="sec tight"><div class="wrap"><div class="sec-hd"><h2 class="h2">What's included.</h2></div>
+<div class="bento"><div class="tile big"><b>15</b><span>Chairs side by side. Your whole group in one row.</span></div>
+<div class="tile"><b>Licensed dentist</b><span>A short check before you sit.</span></div>
+<div class="tile"><b>Live DJ and lounge</b><span>Music, drinks, room to hang out.</span></div>
+<div class="tile"><b>Group or solo</b><span>One chair or the full venue.</span></div></div></div></section>
 
-<section class="sec" aria-labelledby="facts-h">
-<div class="wrap">
-<div class="sec-head"><h2 id="facts-h">Good to know.</h2></div>
-<dl class="facts">
-<div><dt>Dentist first</dt><dd>Every guest has a short check with a licensed dentist before whitening.</dd></div>
-<div><dt>Made for groups</dt><dd>Solo is welcome. Up to fifteen share one row.</dd></div>
-<div><dt>Pricing at launch</dt><dd>Prices go up here before we open.</dd></div>
-<div><dt>Adults only</dt><dd>Guests must be 18 or older.</dd></div>
-</dl>
-</div>
-</section>
-
-<section class="sec stone" aria-labelledby="corp-h">
-<div class="wrap band">
-<div class="band-photo"><img src="assets/img/hall_row.webp" srcset="assets/img/hall_row-m.webp 900w, assets/img/hall_row.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" alt="The empty whitening hall with fifteen white chairs and sheer curtains" width="1600" height="900" loading="lazy" decoding="async"></div>
-<div class="txt"><h2 id="corp-h">Bringing the whole team?</h2><p class="lede">Team nights for 4 to 40, with the lounge to yourselves.</p><a class="btn btn-line" href="corporate/">Corporate events</a></div>
-</div>
-</section>
+<section class="end"><div class="wrap"><h2 class="h2">Bring your people.</h2><button class="btn" type="button" data-book>Reserve chairs</button><p class="note">Pricing at launch.</p></div></section>
 </main>
-<footer class="ft"><div class="wrap">
-<a class="mark" href="">whitenot</a>
-<a class="tlink" href="mailto:hello@whitenot.example">hello@whitenot.example</a>
-<p>Concept visuals. Venue opening soon in BGC.</p>
-</div></footer>
-<div class="scrim" id="scrim"></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Reserve chairs" inert>
-<div class="sheet-hd"><p>Reserve chairs</p><button class="x" type="button" data-sheet-close aria-label="Close">&times;</button></div>
-<div class="sheet-bd">
-<div class="fn-root">
-<form class="fn" novalidate aria-label="Reserve chairs">
-<div class="fn-top"><p class="fn-count"><span data-stepnum>Step 1</span> of 5</p><div class="fn-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
-<fieldset class="fn-step"><legend class="fn-q">Who's coming?</legend>
-<div class="tiles"><button type="button" class="tile" data-pkg="solo" aria-pressed="false"><b>Solo</b><span>1 chair</span></button><button type="button" class="tile" data-pkg="friends" aria-pressed="false"><b>Friends</b><span>2 to 3 chairs</span></button><button type="button" class="tile" data-pkg="team" aria-pressed="false"><b>Team Night</b><span>4 to 14 chairs</span></button><button type="button" class="tile" data-pkg="full" aria-pressed="false"><b>Full Venue</b><span>All 15 chairs</span></button></div>
-<div class="stepper" hidden><span>Chairs</span><div><button type="button" data-dec aria-label="One chair fewer">&minus;</button><output aria-live="polite">2</output><button type="button" data-inc aria-label="One chair more">+</button></div></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">When?</legend>
-<div class="fld"><label for="sh-date">Date</label><input id="sh-date" type="date" data-k="date"></div>
-<div class="tiles tiles3" role="group" aria-label="Time"><button type="button" class="tile" data-time="Afternoon" aria-pressed="false"><b>Afternoon</b></button><button type="button" class="tile" data-time="Evening" aria-pressed="false"><b>Evening</b></button><button type="button" class="tile" data-time="Late" aria-pressed="false"><b>Late</b></button><span aria-hidden="true"></span></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">What's the occasion?</legend>
-<div class="tiles tiles3"><button type="button" class="tile" data-occ="Just because" aria-pressed="false"><b>Just because</b></button><button type="button" class="tile" data-occ="Birthday" aria-pressed="false"><b>Birthday</b></button><button type="button" class="tile" data-occ="Wedding party" aria-pressed="false"><b>Wedding party</b></button><button type="button" class="tile" data-occ="Team night" aria-pressed="false"><b>Team night</b></button></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">Where do we text you?</legend>
-<div class="fld"><label for="sh-name">Name</label><input id="sh-name" data-k="name" autocomplete="name"></div>
-<div class="fld"><label for="sh-phone">Mobile</label><div class="ph-in"><b>+63</b><input id="sh-phone" data-k="phone" inputmode="tel" autocomplete="tel-national" placeholder="917 123 4567"></div></div>
-<div class="fld"><label for="sh-email">Email (optional)</label><input id="sh-email" type="email" data-k="email" autocomplete="email"></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">Look right?</legend>
-<dl class="review"></dl>
-<p class="fn-note">Nothing is charged. We text you to confirm.</p>
-</fieldset>
-<p class="fn-err" role="alert"></p>
-<div class="fn-nav"><button type="button" class="fn-back" data-back hidden>Back</button><button type="submit" class="btn" data-next>Continue</button></div>
-</form>
-<div class="fn-done" hidden tabindex="-1"><span class="tick" aria-hidden="true">&#10003;</span><h3>Request received, <span data-dname></span>.</h3><p>We'll text +63 <span data-dphone></span> to confirm your chairs. Nothing is charged.</p><p class="fn-note" data-dref></p><button type="button" class="btn btn-line" data-restart>Start a new request</button></div>
-</div></div>
-</div>
+<footer class="ft"><div class="wrap"><span class="wm">whitenot</span>
+<nav aria-label="Footer"><a href="#night">The Night</a><a href="corporate/">Corporate</a><a href="book/">Reserve</a><a href="mailto:hello@whitenot.example">hello@whitenot.example</a></nav>
+<p>Concept visuals. Venue opening soon in BGC.</p></div></footer>
+<div class="sheet" id="sheet" aria-hidden="true"><div class="bd" data-close></div>
+<div class="panel" role="dialog" aria-modal="true" aria-label="Reserve chairs"><div class="grab"></div><div class="p-hd"><span class="micro">Reserve</span><button class="x" type="button" data-close aria-label="Close">×</button></div>
+<div class="p-bd"><div class="flow" data-flow id="sf">
+<div class="prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<section class="step on" data-step="1" aria-label="Step 1 of 4"><h3>Who's coming?</h3><div class="opts">
+<button class="opt" type="button" data-pkg="solo">Solo <small>1 chair</small></button>
+<button class="opt" type="button" data-pkg="friends">Friends <small>2 to 3 chairs</small></button>
+<button class="opt" type="button" data-pkg="team">Team Night <small>4 to 14 chairs</small></button>
+<button class="opt" type="button" data-pkg="full">Full Venue <small>All 15 chairs</small></button></div></section>
+<section class="step" data-step="2" aria-label="Step 2 of 4"><h3>How many chairs?</h3>
+<div class="cnt"><button class="rd" type="button" data-dec aria-label="One chair less">−</button><output data-n-out aria-live="polite">8</output><button class="rd" type="button" data-inc aria-label="One chair more">+</button></div>
+<p class="hint" data-pkg-out>Team Night</p>
+<div class="acts"><button class="back" type="button" data-prev>Back</button><button class="btn" type="button" data-next>Continue</button></div></section>
+<section class="step" data-step="3" aria-label="Step 3 of 4"><h3>When?</h3>
+<div class="f"><label for="sf-date">Date</label><input id="sf-date" type="date" data-date></div>
+<div class="f"><span class="sr" id="sf-tl">Time</span><div class="pills" role="group" aria-labelledby="sf-tl"><button class="pill" type="button" data-time="Afternoon">Afternoon</button><button class="pill" type="button" data-time="Evening">Evening</button><button class="pill" type="button" data-time="Late">Late</button></div></div>
+<p class="err" data-err3></p>
+<div class="acts"><button class="back" type="button" data-prev>Back</button><button class="btn" type="button" data-next>Continue</button></div></section>
+<section class="step" data-step="4" aria-label="Step 4 of 4"><h3>Your details.</h3>
+<div class="f"><label for="sf-name">Name</label><input id="sf-name" autocomplete="name" data-name></div>
+<div class="f"><label for="sf-phone">Mobile</label><div class="tel"><span>+63</span><input id="sf-phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="917 123 4567" data-phone></div></div>
+<div class="f"><label for="sf-email">Email</label><input id="sf-email" type="email" autocomplete="email" data-email></div>
+<p class="err" data-err4></p>
+<div class="acts"><button class="back" type="button" data-prev>Back</button><button class="btn" type="button" data-send>Send request</button></div></section>
+<section class="step done" data-step="5" tabindex="-1" aria-live="polite"><div class="tick" aria-hidden="true">✓</div><h3>Request sent.</h3><p class="hint" style="text-align:left">We'll text you to confirm. Pricing at launch.</p>
+<dl class="sum"><div><dt>Chairs</dt><dd data-s-n></dd></div><div><dt>Date</dt><dd data-s-d></dd></div><div><dt>Reference</dt><dd data-s-ref></dd></div></dl>
+<button class="btn ghost" type="button" data-restart style="width:100%">New request</button></section>
+</div></div></div></div>
 <script src="assets/js/site.js" defer></script>
-</body>
-</html>
+</body></html>

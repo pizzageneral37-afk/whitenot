@@ -1,74 +1,47 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
-<title>Whitenot · Reserve chairs</title>
-<meta name="description" content="Reserve chairs at Whitenot in BGC. Five quick steps, nothing charged.">
-<meta name="theme-color" content="#FAF9F6">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../assets/fonts/InstrumentSerif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/InstrumentSerif-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
-
-<link rel="stylesheet" href="../assets/css/site.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="hd"><div class="wrap">
-<a class="mark" href="../" aria-label="whitenot home">whitenot</a>
-<nav class="nav" aria-label="Main">
-<a href="../#night">The night</a><a href="../#room">The room</a><a href="../corporate/">Corporate</a>
-</nav>
-<button class="menu-btn" type="button" data-menu-open aria-controls="menu">Menu</button>
-<a class="btn btn-sm" href="../book/">Reserve</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Whitenot · Reserve chairs</title><meta name="description" content="Reserve whitening chairs at Whitenot, BGC. Solo, friends, team night or the full venue."><meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="preload" href="../assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css"></head>
+<body class="bk-page"><header class="hd"><div class="wrap">
+<a class="wm" href="../" aria-label="whitenot home">whitenot</a>
+<nav class="nav" aria-label="Main"><a href="../#night">The Night</a><a href="../#chairs">15 Chairs</a><a href="../corporate/">Corporate</a></nav>
+<div class="hd-r"><button class="menu-b" type="button" data-menu-open aria-label="Open menu">Menu</button><a class="btn" href="#flow">Reserve</a></div>
 </div></header>
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" inert>
-<div class="menu-top"><span class="mark">whitenot</span><button class="x" type="button" data-menu-close aria-label="Close menu">&times;</button></div>
-<nav aria-label="Mobile"><a href="../">Home</a><a href="../#night">The night</a><a href="../#room">The room</a><a href="../corporate/">Corporate</a></nav>
-<div class="menu-foot"><a class="btn btn-wide" href="../book/">Reserve chairs</a><a class="tlink" href="mailto:hello@whitenot.example">hello@whitenot.example</a></div>
-</div>
-<main id="main" class="bk">
-<div class="bk-row"><div class="rowline"><div class="rowdots" data-rowdots aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p><span data-rowlabel>No chairs yet</span><span>Windows, BGC skyline</span></p></div></div>
-<div class="bk-main">
-<div style="display:grid;gap:12px"><p class="meta">Reservation</p><h1>Reserve your <em>chairs.</em></h1><p class="lede">Five quick steps. Nothing is charged.</p></div>
-
-<div class="fn-root">
-<form class="fn" novalidate aria-label="Reserve chairs">
-<div class="fn-top"><p class="fn-count"><span data-stepnum>Step 1</span> of 5</p><div class="fn-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
-<fieldset class="fn-step"><legend class="fn-q">Who's coming?</legend>
-<div class="tiles"><button type="button" class="tile" data-pkg="solo" aria-pressed="false"><b>Solo</b><span>1 chair</span></button><button type="button" class="tile" data-pkg="friends" aria-pressed="false"><b>Friends</b><span>2 to 3 chairs</span></button><button type="button" class="tile" data-pkg="team" aria-pressed="false"><b>Team Night</b><span>4 to 14 chairs</span></button><button type="button" class="tile" data-pkg="full" aria-pressed="false"><b>Full Venue</b><span>All 15 chairs</span></button></div>
-<div class="stepper" hidden><span>Chairs</span><div><button type="button" data-dec aria-label="One chair fewer">&minus;</button><output aria-live="polite">2</output><button type="button" data-inc aria-label="One chair more">+</button></div></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">When?</legend>
-<div class="fld"><label for="bk-date">Date</label><input id="bk-date" type="date" data-k="date"></div>
-<div class="tiles tiles3" role="group" aria-label="Time"><button type="button" class="tile" data-time="Afternoon" aria-pressed="false"><b>Afternoon</b></button><button type="button" class="tile" data-time="Evening" aria-pressed="false"><b>Evening</b></button><button type="button" class="tile" data-time="Late" aria-pressed="false"><b>Late</b></button><span aria-hidden="true"></span></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">What's the occasion?</legend>
-<div class="tiles tiles3"><button type="button" class="tile" data-occ="Just because" aria-pressed="false"><b>Just because</b></button><button type="button" class="tile" data-occ="Birthday" aria-pressed="false"><b>Birthday</b></button><button type="button" class="tile" data-occ="Wedding party" aria-pressed="false"><b>Wedding party</b></button><button type="button" class="tile" data-occ="Team night" aria-pressed="false"><b>Team night</b></button></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">Where do we text you?</legend>
-<div class="fld"><label for="bk-name">Name</label><input id="bk-name" data-k="name" autocomplete="name"></div>
-<div class="fld"><label for="bk-phone">Mobile</label><div class="ph-in"><b>+63</b><input id="bk-phone" data-k="phone" inputmode="tel" autocomplete="tel-national" placeholder="917 123 4567"></div></div>
-<div class="fld"><label for="bk-email">Email (optional)</label><input id="bk-email" type="email" data-k="email" autocomplete="email"></div>
-</fieldset>
-<fieldset class="fn-step" hidden><legend class="fn-q">Look right?</legend>
-<dl class="review"></dl>
-<p class="fn-note">Nothing is charged. We text you to confirm.</p>
-</fieldset>
-<p class="fn-err" role="alert"></p>
-<div class="fn-nav"><button type="button" class="fn-back" data-back hidden>Back</button><button type="submit" class="btn" data-next>Continue</button></div>
-</form>
-<div class="fn-done" hidden tabindex="-1"><span class="tick" aria-hidden="true">&#10003;</span><h3>Request received, <span data-dname></span>.</h3><p>We'll text +63 <span data-dphone></span> to confirm your chairs. Nothing is charged.</p><p class="fn-note" data-dref></p><button type="button" class="btn btn-line" data-restart>Start a new request</button></div>
-</div>
-</div>
+<div class="menu" id="menu" inert aria-label="Menu"><div class="menu-top"><a class="wm" href="../">whitenot</a><button class="x" type="button" data-menu-close aria-label="Close menu">×</button></div>
+<nav><a href="../#night">The Night</a><a href="../#chairs">15 Chairs</a><a href="../corporate/">Corporate</a><a href="../book/">Reserve</a></nav>
+<a class="btn" href="../book/">Reserve chairs</a></div>
+<main>
+<div class="bk-top"><div class="stage"  data-studio><picture><source media="(max-width:699px)" srcset="../assets/img/studio-m.webp"><img class="poster" src="../assets/img/studio-d.webp" alt="Fifteen white reclining chairs in an arc, eight with cobalt lamps on" width="1600" height="760" fetchpriority="high" decoding="async"></picture><p class="bk-read" aria-live="polite"><span data-n-out>8</span> of 15 chairs</p></div></div>
+<section class="bk"><h1 class="h2">Reserve chairs.</h1><div class="flow" data-flow id="flow">
+<div class="prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<section class="step on" data-step="1" aria-label="Step 1 of 4"><h3>Who's coming?</h3><div class="opts">
+<button class="opt" type="button" data-pkg="solo">Solo <small>1 chair</small></button>
+<button class="opt" type="button" data-pkg="friends">Friends <small>2 to 3 chairs</small></button>
+<button class="opt" type="button" data-pkg="team">Team Night <small>4 to 14 chairs</small></button>
+<button class="opt" type="button" data-pkg="full">Full Venue <small>All 15 chairs</small></button></div></section>
+<section class="step" data-step="2" aria-label="Step 2 of 4"><h3>How many chairs?</h3>
+<div class="cnt"><button class="rd" type="button" data-dec aria-label="One chair less">−</button><output data-n-out aria-live="polite">8</output><button class="rd" type="button" data-inc aria-label="One chair more">+</button></div>
+<p class="hint" data-pkg-out>Team Night</p>
+<div class="acts"><button class="back" type="button" data-prev>Back</button><button class="btn" type="button" data-next>Continue</button></div></section>
+<section class="step" data-step="3" aria-label="Step 3 of 4"><h3>When?</h3>
+<div class="f"><label for="flow-date">Date</label><input id="flow-date" type="date" data-date></div>
+<div class="f"><span class="sr" id="flow-tl">Time</span><div class="pills" role="group" aria-labelledby="flow-tl"><button class="pill" type="button" data-time="Afternoon">Afternoon</button><button class="pill" type="button" data-time="Evening">Evening</button><button class="pill" type="button" data-time="Late">Late</button></div></div>
+<p class="err" data-err3></p>
+<div class="acts"><button class="back" type="button" data-prev>Back</button><button class="btn" type="button" data-next>Continue</button></div></section>
+<section class="step" data-step="4" aria-label="Step 4 of 4"><h3>Your details.</h3>
+<div class="f"><label for="flow-name">Name</label><input id="flow-name" autocomplete="name" data-name></div>
+<div class="f"><label for="flow-phone">Mobile</label><div class="tel"><span>+63</span><input id="flow-phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="917 123 4567" data-phone></div></div>
+<div class="f"><label for="flow-email">Email</label><input id="flow-email" type="email" autocomplete="email" data-email></div>
+<p class="err" data-err4></p>
+<div class="acts"><button class="back" type="button" data-prev>Back</button><button class="btn" type="button" data-send>Send request</button></div></section>
+<section class="step done" data-step="5" tabindex="-1" aria-live="polite"><div class="tick" aria-hidden="true">✓</div><h3>Request sent.</h3><p class="hint" style="text-align:left">We'll text you to confirm. Pricing at launch.</p>
+<dl class="sum"><div><dt>Chairs</dt><dd data-s-n></dd></div><div><dt>Date</dt><dd data-s-d></dd></div><div><dt>Reference</dt><dd data-s-ref></dd></div></dl>
+<button class="btn ghost" type="button" data-restart style="width:100%">New request</button></section>
+</div></section>
 </main>
-<footer class="ft"><div class="wrap">
-<a class="mark" href="../">whitenot</a>
-<a class="tlink" href="mailto:hello@whitenot.example">hello@whitenot.example</a>
-<p>Concept visuals. Venue opening soon in BGC.</p>
-</div></footer>
+<footer class="ft"><div class="wrap"><span class="wm">whitenot</span>
+<nav aria-label="Footer"><a href="../#night">The Night</a><a href="../corporate/">Corporate</a><a href="../book/">Reserve</a><a href="mailto:hello@whitenot.example">hello@whitenot.example</a></nav>
+<p>Concept visuals. Venue opening soon in BGC.</p></div></footer>
 <script src="../assets/js/site.js" defer></script>
-</body>
-</html>
+</body></html>
