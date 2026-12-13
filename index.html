@@ -23,8 +23,11 @@
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="./" aria-label="Whitenot home"><svg class="wn-word" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -2 314.0 72" aria-hidden="true"><g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path class="wn-l" d="M5.5 24 V46 C5.5 57 10.5 64 16.5 64 C22.5 64 27.5 57 27.5 46 V36 M27.5 46 C27.5 57 32.5 64 38.5 64 C44.5 64 49.5 57 49.5 46 V24" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M60.5 0 V64 M60.5 44 C60.5 31 66.5 24 75.5 24 C84.5 24 90.5 31 90.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M101.5 26 V64" stroke="#FFFFFF" pathLength="1"/><circle class="wn-dot" cx="101.5" cy="9" r="6.2" fill="#7FB2FF"/><path class="wn-l" d="M118.5 4 V51 C118.5 60 122.5 64 129.5 64 H133.5 M112.5 24 H132.5" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M146.5 44 H183.5 C183.5 31 175.5 24 164.5 24 C152.5 24 144.5 32 144.5 44 C144.5 56 152.5 64 164.5 64 C172.5 64 178.5 60 181.5 54" stroke="#FFFFFF" pathLength="1"/><path class="wn-l" d="M195.5 24 V64 M195.5 44 C195.5 31 201.5 24 210.5 24 C219.5 24 225.5 31 225.5 44 V64" stroke="#FFFFFF" pathLength="1"/><path class="wn-l wn-o" d="M256.5 24 A20 20 0 1 1 256.5 64 A20 20 0 1 1 256.5 24" stroke="#7FB2FF" pathLength="1"/><path class="wn-l" d="M293.5 4 V51 C293.5 60 297.5 64 304.5 64 H308.5 M287.5 24 H307.5" stroke="#FFFFFF" pathLength="1"/></g></svg></a>
 <nav class="nav-links" aria-label="Main"><a href="#night">The Night</a><a href="#chairs">15 Chairs</a><a href="./corporate/">Corporate</a></nav>
-<a class="btn btn-led" href="./book/" data-book><span class="dot" aria-hidden="true"></span>Book</a>
+<a class="btn btn-led nav-book" href="./book/" data-book><span class="dot" aria-hidden="true"></span>Book</a>
+<button class="nav-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav" data-menu><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m1" d="M4 8h16"/><path class="m2" d="M4 16h16"/></svg></button>
 </div></header>
+<div class="mnav" id="mnav" hidden data-mnav><nav aria-label="Mobile"><a href="#night">The Night</a><a href="#chairs">15 Chairs</a><a href="./corporate/">Corporate</a><a href="./book/">Book</a></nav>
+<p>Teeth-whitening nights in BGC.</p></div>
 <main id="main">
 <section class="hero" aria-labelledby="h1">
  <div class="hero-media">
@@ -36,6 +39,7 @@
    <span class="eyebrow">BGC · Metro Manila</span>
    <h1 class="d1 h7" id="h1"><span class="ln"><span>One glowing</span></span><span class="ln"><span class="glowword">row.</span></span></h1>
    <p class="sub7">15 chairs. DJ. Drinks. Licensed dentist.</p>
+   <div class="m-cta"><a class="btn btn-led btn-block" href="#book" data-book><span class="dot" aria-hidden="true"></span>Reserve chairs</a><div class="m-links"><a href="#chairs">Explore 15 chairs</a><a href="./corporate/">Corporate events</a></div></div>
   </div>
   <div class="funnel" id="book" data-funnel aria-label="Booking request"><noscript><p class="small">Booking needs JavaScript. Email <a href="mailto:hello@whitenot.example">hello@whitenot.example</a> with your date and group size.</p></noscript></div>
  </div>
@@ -77,7 +81,7 @@
     <b data-mode>Solo</b><p data-modep></p><ol class="row-flow" data-rowflow aria-label="How the session flows"></ol><span class="row-time">60–90 min per guest.</span>
     <label class="vh" for="rowslider">Number of chairs</label>
     <input class="slider" id="rowslider" type="range" min="1" max="15" value="1" step="1">
-    <div class="presets" role="group" aria-label="Quick picks"><button type="button" data-preset-n="1" aria-pressed="false">Solo</button><button type="button" data-preset-n="3" aria-pressed="false">Friends</button><button type="button" data-preset-n="8" aria-pressed="false">Team of 8</button><button type="button" data-preset-n="15" aria-pressed="false">Full row</button></div>
+    <div class="presets" role="group" aria-label="Quick picks"><button type="button" data-preset-n="1" aria-pressed="false" aria-label="Solo"><span class="pl">Solo</span><span class="pn" aria-hidden="true">1</span></button><button type="button" data-preset-n="3" aria-pressed="false" aria-label="Friends"><span class="pl">Friends</span><span class="pn" aria-hidden="true">3</span></button><button type="button" data-preset-n="8" aria-pressed="false" aria-label="Team of 8"><span class="pl">Team of 8</span><span class="pn" aria-hidden="true">8</span></button><button type="button" data-preset-n="15" aria-pressed="false" aria-label="Full row"><span class="pl">Full row</span><span class="pn" aria-hidden="true">15</span></button></div>
    </div>
    <a class="btn btn-led" href="#book" data-book data-rowbook data-size="1"><span class="dot" aria-hidden="true"></span>Book this chair</a>
   </div>
@@ -99,7 +103,7 @@
   </div>
   <div class="cf">
    <div class="cf-media" aria-hidden="true"><div class="cf-sticky"><figure class="cf-frame on"><img src="./assets/img/arrive.webp" alt="A work team laughing together in the lift on the way up" width="1280" height="720" loading="lazy"><figcaption>Arrive</figcaption></figure><figure class="cf-frame"><img src="./assets/img/lounge.webp" alt="Friends dancing and laughing in the lounge while the DJ plays" width="1280" height="720" loading="lazy"><figcaption>Lounge and DJ</figcaption></figure><figure class="cf-frame"><img src="./assets/img/dentist.webp" alt="A guest gives a thumbs-up after his dentist check" width="1280" height="720" loading="lazy"><figcaption>A dentist checks everyone</figcaption></figure><figure class="cf-frame"><img src="./assets/img/whiten.webp" alt="Two coworkers high-five across their whitening chairs at night" width="1280" height="720" loading="lazy"><figcaption>Whiten side by side</figcaption></figure><figure class="cf-frame"><img src="./assets/img/photos.webp" alt="A guest smiles for his headshot while colleagues cheer" width="1280" height="720" loading="lazy"><figcaption>Photos, then home</figcaption></figure><div class="cf-rail"><i class="on"></i><i></i><i></i><i></i><i></i></div></div></div>
-   <div class="cf-text"><article class="chapter on"><img class="cm" src="./assets/img/arrive.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">01</span><h3>Arrive</h3><p>Quick check-in. Music on.</p></article><article class="chapter"><img class="cm" src="./assets/img/lounge.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">02</span><h3>Lounge and DJ</h3><p>Iced calamansi, fresh fruit, your crew.</p></article><article class="chapter"><img class="cm" src="./assets/img/dentist.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">03</span><h3>A dentist checks everyone</h3><p>A licensed dentist checks everyone first.</p></article><article class="chapter"><img class="cm" src="./assets/img/whiten.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">04</span><h3>Whiten side by side</h3><p>Gel, LED mouthpiece, music. Side by side.</p></article><article class="chapter"><img class="cm" src="./assets/img/photos.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">05</span><h3>Photos, then home</h3><p>Group photo and aftercare tips.</p></article></div>
+   <div class="cf-text" data-snap><article class="chapter on"><img class="cm" src="./assets/img/arrive.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">01</span><h3>Arrive</h3><p>Quick check-in. Music on.</p></article><article class="chapter"><img class="cm" src="./assets/img/lounge.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">02</span><h3>Lounge and DJ</h3><p>Iced calamansi, fresh fruit, your crew.</p></article><article class="chapter"><img class="cm" src="./assets/img/dentist.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">03</span><h3>A dentist checks everyone</h3><p>A licensed dentist checks everyone first.</p></article><article class="chapter"><img class="cm" src="./assets/img/whiten.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">04</span><h3>Whiten side by side</h3><p>Gel, LED mouthpiece, music. Side by side.</p></article><article class="chapter"><img class="cm" src="./assets/img/photos.webp" alt="" width="1280" height="720" loading="lazy"><span class="cn">05</span><h3>Photos, then home</h3><p>Group photo and aftercare tips.</p></article></div>
   </div>
  </div>
 </section>
@@ -127,7 +131,7 @@
 <section class="packs sheet" id="packages" aria-labelledby="pk-h">
  <div class="wrap">
   <div class="packs-head"><h2 class="d2" id="pk-h">Pick your night.</h2><p class="lede">Dentist check included. Pricing at launch.</p></div>
-  <div class="pk-grid">
+  <div class="pk-grid" data-snap>
    <article class="pk pk-feature"><div class="ph"><img src="./assets/img/pkg-team.webp" alt="A work team arriving together, cheering" width="1280" height="720" loading="lazy"><span class="flag">For teams</span></div>
     <div class="bd"><h3>Team Night</h3><p class="who">4 to 15 people</p>
     <ul><li>Private lounge and DJ</li><li>Dentist check for all</li><li>The row, side by side</li></ul>
@@ -164,7 +168,7 @@
  </div>
 </section>
 </main>
-<div class="float-book"><a class="btn btn-led" href="#book" data-book><span class="dot" aria-hidden="true"></span>Reserve chairs</a></div>
+<div class="bsheet" hidden data-bsheet role="dialog" aria-modal="true" aria-label="Reserve chairs"><div class="bs-bd" data-bs-close></div><div class="bs-panel"><div class="bs-head" data-bs-drag><span class="bs-grab" aria-hidden="true"></span><button class="bs-x" type="button" data-bs-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="bs-body"></div></div></div>
 
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
