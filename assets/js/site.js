@@ -39,7 +39,7 @@ function Flow(root){
   var steps=$$('.step',root),bars=$$('.prog i',root),cur=1;
   function go(k,noFocus){cur=k;steps.forEach(function(s){s.classList.toggle('on',+s.dataset.step===k);});bars.forEach(function(b,i){b.classList.toggle('on',i<Math.min(k,4));});
     $('.prog',root).style.visibility=k===5?'hidden':'visible';
-    if(!noFocus){var st=$('.step.on',root),f=k===5?st:$('h3',st);if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true});}}
+    if(!noFocus){var st=$('.step.on',root),f=k===5?st:$('h2',st);if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true});}}
     root.dispatchEvent(new CustomEvent('step',{detail:k}));}
   function paint(){
     $$('[data-pkg]',root).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.pkg===S.pkg));});
@@ -86,7 +86,7 @@ function openSheet(o){
   if(!sheet){var fl=$('#flow');if(fl){fl.scrollIntoView({behavior:reduce?'auto':'smooth'});}return;}
   if(o.n)set({n:o.n,pkg:o.pkg||pkgFor(o.n)});if(o.note!=null)S.note=o.note;
   sheetFocus=document.activeElement;sheet.classList.add('on');sheet.setAttribute('aria-hidden','false');document.body.classList.add('lock');
-  flows.sf.go(o.step||1,true);setTimeout(function(){var h=$('.step.on h3',sheet)||$('.x',sheet);h.setAttribute('tabindex','-1');h.focus({preventScroll:true});},60);
+  flows.sf.go(o.step||1,true);setTimeout(function(){var h=$('.step.on h2',sheet)||$('.x',sheet);h.setAttribute('tabindex','-1');h.focus({preventScroll:true});},60);
 }
 function closeSheet(){if(!sheet||!sheet.classList.contains('on'))return;sheet.classList.remove('on');sheet.setAttribute('aria-hidden','true');document.body.classList.remove('lock');sheetFocus&&sheetFocus.focus({preventScroll:true});}
 window.openBooking=openSheet;
@@ -153,9 +153,12 @@ if(stages.length){
   var boot=function(st){if(st.__b)return;st.__b=1;if(!glOK()){document.documentElement.classList.add('no-gl');return;}
     import(STUDIO).then(function(m){var s=m.mountStudio(st,{n:S.n,reduce:reduce,compact:!!st.closest('.bk-top'),onPick:function(n){set({n:n});}});studios.push(s);s.set(S.n);})
     .catch(function(e){(window.__wnErr=window.__wnErr||[]).push(String(e));document.documentElement.classList.add('no-gl');});};
+  /* the poster is a real render of the studio, so WebGL only spins up once the visitor engages (keeps first load light) */
+  var engaged=false,armed=[];
+  var engage=function(){if(engaged)return;engaged=true;armed.forEach(function(f){f();});};
+  ['pointerdown','touchstart','keydown','wheel','scroll','pointermove'].forEach(function(ev){addEventListener(ev,engage,{passive:true,once:true});});
   stages.forEach(function(st){
-    if(st.closest('.bk-top')){var go=function(){setTimeout(function(){(window.requestIdleCallback||setTimeout)(function(){boot(st);},{timeout:1200});},400);};document.readyState==='complete'?go():addEventListener('load',go);}
-    else new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();boot(st);}},{rootMargin:'500px 0px'}).observe(st);
+    armed.push(function(){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();boot(st);}},{rootMargin:'400px 0px'}).observe(st);});
   });
 }
 /* /book/: flow step changes keep the 3D bar in view on phones */

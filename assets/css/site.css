@@ -138,7 +138,7 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border:0;border-radiu
 .prog i.on{background:var(--c)}
 .step{display:none}.step.on{display:block;animation:fadein .45s var(--ease)}
 @keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.step h3{font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1;margin-bottom:22px}
+.step h2{font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1;margin-bottom:22px}
 .opts{display:grid;gap:10px}
 .opt{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:64px;padding:0 20px;border-radius:18px;background:var(--s);text-align:left;font-size:18px;font-weight:700;letter-spacing:-.02em;transition:background .2s,color .2s,transform .2s}
 .opt small{font-size:14px;font-weight:500;color:var(--g)}
