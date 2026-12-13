@@ -163,6 +163,14 @@ if(stages.length){
     armed.push(function(){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();boot(st);}},{rootMargin:'400px 0px'}).observe(st);});
   });
 }
+/* hero 3D */
+var hs=$('[data-hero3d]');
+if(hs){var hm=null,want='led';
+  $$('[data-mode]',hs).forEach(function(b){b.addEventListener('click',function(){want=b.dataset.mode;$$('[data-mode]',hs).forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});hm&&hm.setMode(want);});});
+  var bootH=function(){if(hs.__b)return;hs.__b=1;if(!glOK())return;import(STUDIO).then(function(m){hm=m.mountHero(hs,{reduce:reduce,mode:want});}).catch(function(e){(window.__wnErr=window.__wnErr||[]).push(String(e));});};
+  var hEng=function(){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();bootH();}}).observe(hs);};
+  ['pointerdown','touchstart','keydown','wheel','scroll','pointermove'].forEach(function(ev){addEventListener(ev,hEng,{passive:true,once:true});});
+}
 /* /book/: flow step changes keep the 3D bar in view on phones */
 set({n:S.n});
 })();
