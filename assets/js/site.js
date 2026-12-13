@@ -163,13 +163,29 @@ if(stages.length){
     armed.push(function(){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();boot(st);}},{rootMargin:'400px 0px'}).observe(st);});
   });
 }
-/* hero 3D */
-var hs=$('[data-hero3d]');
-if(hs){var hm=null,want='led';
-  $$('[data-mode]',hs).forEach(function(b){b.addEventListener('click',function(){want=b.dataset.mode;$$('[data-mode]',hs).forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});hm&&hm.setMode(want);});});
-  var bootH=function(){if(hs.__b)return;hs.__b=1;if(!glOK())return;import(STUDIO).then(function(m){hm=m.mountHero(hs,{reduce:reduce,mode:want});}).catch(function(e){(window.__wnErr=window.__wnErr||[]).push(String(e));});};
-  var hEng=function(){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();bootH();}}).observe(hs);};
-  ['pointerdown','touchstart','keydown','wheel','scroll','pointermove'].forEach(function(ev){addEventListener(ev,hEng,{passive:true,once:true});});
+/* v14 hero quick form */
+var qf=$('[data-qf]');
+if(qf){var qn=3,qErr=$('[data-qf-err]',qf),qName=$('[data-qf-name]',qf),qC=$('[data-qf-contact]',qf),last=null;
+  var qPaint=function(){$$('[data-qn]',qf).forEach(function(b){b.setAttribute('aria-checked',String(+b.dataset.qn===qn));});};
+  $$('[data-qn]',qf).forEach(function(b){b.addEventListener('click',function(){qn=+b.dataset.qn;qPaint();});});
+  var okEls=function(on){$('[data-qf-ok]',qf).setAttribute('aria-hidden',String(!on));$$('[data-qf-ok] button,[data-qf-ok] .qf-t',qf).forEach(function(x){x.tabIndex=on?0:-1;});$$('[data-qf-in] button,[data-qf-in] input,[data-qf-in] a',qf).forEach(function(x){x.tabIndex=on?-1:0;});};
+  [qName,qC].forEach(function(x){x.addEventListener('input',function(){x.removeAttribute('aria-invalid');qErr.textContent='';});});
+  qf.addEventListener('submit',function(ev){ev.preventDefault();
+    var name=qName.value.trim(),c=qC.value.trim(),em='',ph='';
+    if(name.length<2){qName.setAttribute('aria-invalid','true');qErr.textContent='Add your name.';qName.focus();return;}
+    if(c.indexOf('@')>-1){if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c)){qC.setAttribute('aria-invalid','true');qErr.textContent='Check your email address.';qC.focus();return;}em=c;}
+    else{var d=c.replace(/\D/g,'').replace(/^63/,'').replace(/^0/,'');if(!/^9\d{9}$/.test(d)){qC.setAttribute('aria-invalid','true');qErr.textContent=c?'Use a PH mobile like 0917 123 4567, or an email.':'Add a phone or email.';qC.focus();return;}ph='+63'+d;}
+    qErr.textContent='';var pkg=pkgFor(qn),ref='WN-'+Math.random().toString(36).slice(2,7).toUpperCase();
+    set({n:qn,pkg:pkg,name:name,phone:ph,email:em});
+    last={n:qn,pkg:pkg,name:name,ph:ph,em:em};
+    var payload={ref:ref,pkg:pkg,chairs:qn,date:'',time:'',name:name,phone:ph,email:em,note:'',page:location.pathname,at:new Date().toISOString(),source:'hero-quick-form'};
+    sendBooking(payload).then(function(){$('[data-qf-n]',qf).textContent=qn===1?'1 chair':qn+' chairs';qf.classList.add('done');okEls(true);$('.qf-t',qf).focus({preventScroll:true});});
+  });
+  $('[data-qf-date]',qf).addEventListener('click',function(){if(!last)return;
+    if(sheet){var n=$('[data-name]',sheet),p=$('[data-phone]',sheet),e=$('[data-email]',sheet);if(n)n.value=last.name;if(p&&last.ph){var d=last.ph.slice(3);p.value=d.replace(/^(\d{3})(\d{3})(\d{4})$/,'$1 $2 $3');}if(e)e.value=last.em;}
+    openSheet({n:last.n,pkg:last.pkg,step:3});});
+  $('[data-qf-done]',qf).addEventListener('click',function(){qf.classList.remove('done');okEls(false);qName.value='';qC.value='';qName.focus({preventScroll:true});});
+  okEls(false);qPaint();
 }
 /* /book/: flow step changes keep the 3D bar in view on phones */
 set({n:S.n});
